@@ -1,0 +1,151 @@
+title,company,location,skills,salary,job_url,description,job_posted_date,skills_list,skill_overlap_count
+AI Solutions Architect / Field Application Engineer,"Advanced Micro Devices, Inc","Austin, TX","['Python', 'TensorFlow', 'PyTorch']",,https://careers.amd.com/careers-home/jobs/78618?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"WHAT YOU DO AT AMD CHANGES EVERYTHING
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond. Together, we advance your career.
+
+THE ROLE:
+
+We are looking for an AI enthusiast with strong technical fundamentals and customer-facing aptitude to join AMD as an AI Solutions Architect / Field Application Engineer. This is a frontline, tip-of-the-spear role where you will work closely with customers, internal engineering teams, and ecosystem partners to help deploy, optimize, and scale AI and high-performance workloads on AMD CPU and GPU platforms.
+
+This role blends hands-on systems work, AI workload enablement, and technical program management. You will help customers move from early exploration through proof-of-concept and into production, while acting as a technical bridge between field requirements and internal AMD teams.
+
+THE PERSON:
+
+Does this sound like you? We’d love to talk!
+• Excellent problem-solving, time-management, prioritization, and organizational skills, able to lead complex problems, involving multi-disciplined, multi-functional teams and many priorities at once
+• A standout colleague with excellent collaborative skills, and ability to work independently or as part of a team
+• Outstanding oral and written communication skills and demonstrated success in building strong technical relationships (internal: Sales, Marketing, Engineering and external: OEM)
+• Attention to detail combined with outstanding planning and organizational skills
+
+KEY RESPONSIBILITIES:
+
+Customer & Field Engagement
+• Serve as a technical point of contact for customers, supporting AI and HPC workloads on AMD CPU and GPU platforms.
+• Work directly with customers to understand their use cases, requirements, and constraints, and guide them through solution design and deployment.
+• Deliver technical presentations, demos, and architecture walkthroughs to both technical and non-technical audiences.
+• Program-manage customer opportunities as they grow in complexity, coordinating activities across internal and external stakeholders.
+
+Technical Enablement & Hands-On Work
+• Perform hands-on system bring-up including hardware installation, firmware configuration, OS installation, and driver setup.
+• Deploy and validate open-source AI and HPC software stacks (e.g., Linux, ROCm, AI frameworks, containers).
+• Run functionality, performance, and scalability benchmarks on CPU and GPU workloads.
+• Perform first-level profiling and analysis of applications to identify performance bottlenecks and optimization opportunities.
+• Support AI workloads such as training, inference, and data preprocessing across CPU and GPU platforms.
+
+Architecture & Platform Knowledge
+• Develop working knowledge of AMD CPU and GPU architectures and how they impact real-world workloads.
+• Understand full-stack solutions spanning hardware, system software, drivers, frameworks, and applications.
+• Assist in solution design for on-premises, cloud, and hybrid deployments.
+
+Cross-Functional Collaboration
+• Collaborate closely with engineering, product management, marketing, and sales teams to represent customer needs.
+• Provide structured feedback from the field to help influence product features, documentation, and roadmap decisions.
+• Contribute to internal knowledge sharing, best practices, and team initiatives.
+
+REQUIRED QUALIFICATIONS:
+• Bachelor’s degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field (or equivalent practical experience).
+• Strong interest in AI/ML technologies and a desire to work across hardware and software layers.
+• Hands-on experience with Linux-based systems.
+• Programming experience in one or more of the following: Python, C/C++, Bash.
+• Familiarity with AI frameworks or tools (e.g., PyTorch, TensorFlow, ONNX, Hugging Face, or similar).
+• Strong communication skills with the ability to explain technical concepts clearly.
+• Ability to work effectively in a team-oriented, cross-functional environment.
+
+PREFERRED QUALIFICATIONS:
+• Experience working with GPU computing and/or accelerator-based workloads.
+• Exposure to profiling and performance analysis tools for CPU and GPU workloads.
+• Understanding of computer architecture concepts (CPU pipelines, memory hierarchy, GPU execution models).
+• Experience setting up or working in a lab environment with servers, networking, and storage.
+• Familiarity with cloud platforms such as AWS, Azure, Google Cloud, or Oracle Cloud, including compute instance types and accelerators.
+• Knowledge of containers and orchestration (Docker, Kubernetes).
+• Prior internship, co-op, or project experience in customer-facing or field engineering roles.
+
+What Success Looks Like in This Role
+• Customers are able to successfully deploy and optimize AI/CPU workloads on AMD platforms with your support.
+• You build credibility as a trusted technical advisor internally and externally.
+• You grow quickly in both technical depth and customer engagement skills, taking on increasingly complex opportunities.
+• You actively contribute to a collaborative, high-performing team culture.
+
+LOCATIONS:
+
+Austin, TX but can be flexible
+
+(Hybrid / Onsite as required for customer and lab engagements)
+
+#LI-RF1
+
+#LI-HYBRID
+
+This role is not eligible for visa sponsorship.
+
+Benefits offered are described: AMD benefits at a glance.
+
+AMD does not accept unsolicited resumes from headhunters, recruitment agencies, or fee-based recruitment services. AMD and its subsidiaries are equal opportunity, inclusive employers and will consider all applicants without regard to age, ancestry, color, marital status, medical condition, mental or physical disability, national origin, race, religion, political and/or third-party affiliation, sex, pregnancy, sexual orientation, gender identity, military or veteran status, or any other characteristic protected by law. We encourage applications from all qualified candidates and will accommodate applicants’ needs under the respective laws throughout all stages of the recruitment and selection process.
+
+AMD may use Artificial Intelligence to help screen, assess or select applicants for this position. AMD’s “Responsible AI Policy” is available here.
+
+This posting is for an existing vacancy.",15 days ago,"['python', 'tensorflow', 'pytorch']",3
+AI Engineer,Relay Human Cloud,"Dallas, TX","['Python', 'TensorFlow', 'PyTorch']",,https://www.relayhumancloud.com/jobs/ai-engineer/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Job Overview
+
+The AI Engineer in the real estate sector plays a pivotal role in designing, developing, and implementing advanced artificial intelligence solutions to optimize property management, valuation, and customer engagement processes. This role involves collaborating closely with data scientists, software developers, and real estate analysts to create predictive models, automate workflows, and enhance decision-making through machine learning and natural language processing technologies. The AI Engineer ensures compliance with relevant data privacy regulations and integrates AI systems with existing real estate platforms to drive innovation and operational efficiency across various business units.
+
+Duties & Responsibilities
+• Design, develop, and deploy AI models and algorithms tailored to real estate applications such as property valuation, predictive analytics, and customer behavior analysis.
+• Collaborate with data scientists, software engineers, and business stakeholders to integrate AI solutions into existing platforms and workflows.
+• Analyze large datasets to extract actionable insights and improve model accuracy and performance.
+• Maintain and optimize AI systems to ensure scalability, reliability, and compliance with industry regulations.
+• Stay current with emerging AI technologies and real estate market trends to recommend innovative solutions.
+• Document AI development processes and provide technical support and training to team members.
+
+Education & Training
+• Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, or a related field; Master’s degree preferred
+• Relevant certifications in AI, machine learning, or data analytics (e.g., TensorFlow Developer Certificate, AWS Certified Machine Learning)
+• Training in real estate technology platforms and data management systems is advantageous
+• Continuous professional development in emerging AI technologies and regulatory compliance related to data privacy and real estate transactions
+
+Knowledge, Skills & Experience
+• Strong understanding of machine learning algorithms, neural networks, and natural language processing techniques
+• Proficiency in programming languages such as Python, R, or Java, and experience with AI frameworks like TensorFlow or PyTorch
+• Knowledge of real estate market dynamics, property valuation models, and transaction processes
+• Familiarity with data privacy laws and ethical considerations in AI applications within real estate
+• Analytical mindset with the ability to translate complex data into actionable insights
+• Excellent problem-solving skills and adaptability to evolving technologies
+• Effective communication skills to collaborate with cross-functional teams including real estate professionals and IT specialists
+• Detail-oriented with a commitment to maintaining data accuracy and system integrity",8 days ago,"['python', 'tensorflow', 'pytorch']",3
+Distinguished AI/ML Engineering Lead,Frontier Technology Inc.,"Dallas, TX","['Python', 'TensorFlow', 'MLflow', 'PyTorch']",,https://veterans.usnlx.com/dallas-tx/distinguished-aiml-engineering-lead/D447BD709CCB4B8F9BB6898B87D51797/job/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Overview
+
+Frontier Technology Inc. (FTI) delivers mission-focused solutions to the Department of Defense and Intelligence Community through advanced engineering, digital transformation, and program execution expertise. We help our customers solve complex challenges and achieve mission success by integrating people, process, and technology.
+
+FTI is seeking a Distinguished AI/ML Engineer to serve as a technical leader, architect, and integrator - designing, building, deploying, and sustaining AI systems that transform complex mission data into trusted, explainable insights.
+
+This is a hands-on builder role, not an analytics management position. The ideal candidate is equally comfortable writing model code, standing up ML pipelines, and integrating AI inference services into operational systems within secure environments. The right candidate blends deep AI/ML engineering expertise with system-level architecture leadership and an ability to unify data engineering, simulation modeling, and responsible AI principles into scalable, mission-ready capabilities.
+
+Responsibilities
+• Architect and integrate hybrid AI systems that combine traditional machine learning, deep learning, large language models (LLMs), and retrieval-augmented generation (RAG) pipelines.
+• Design and deploy scalable AI architectures including APIs, microservices, and model-serving frameworks that integrate seamlessly with analytic, simulation, or operational systems.
+• Lead the full AI/ML lifecycle - from data ingestion and feature engineering through training, deployment, and sustainment within secure DoD environments (IL5/IL6, ATO, GovCloud).
+• Engineer event-driven data pipelines and feature stores for both structured and unstructured data, including text, imagery, and simulation outputs.
+• Ensure Responsible AI practices by embedding traceability, explainability, and confidence scoring into deployed systems.
+• Implement and maintain MLOps pipelines (MLflow, Kubeflow, Airflow, Docker/Kubernetes) to support continuous integration, retraining, and drift detection.
+• Transition R&D prototypes into production, optimizing for mission constraints such as limited compute, edge environments, or disconnected operations.
+• Provide technical leadership and mentorship, setting standards for model quality, architectural design, and ethical AI deployment across programs.
+• Collaborate across engineering, data, and modeling teams to unify FTI's AI portfolio, ensuring interoperability and reuse across mission systems.
+• Support proposal and solution development, providing technical inputs for AI/ML architectures, data strategies, and Responsible AI assurance frameworks.
+
+Education/Qualifications
+• *Preferring candidates close to Dayton OH, Chesapeake VA, Huntsville AL, or Colorado Springs CO. Or willing to travel to these locations and customer sites, as needed.
+• Bachelor's degree in Computer Science, Engineering, or a related technical field (Master's or Ph.D. preferred).
+• 10+ years of overall experience in AI/ML development, with 5+ years designing and deploying scalable AI/ML architectures, including at least two full lifecycle implementations (from prototype to operational system).
+• Proficiency in Python, PyTorch, TensorFlow, and modern ML frameworks.
+• Experience designing or deploying systems using vector databases (Milvus, Pinecone, Weaviate), knowledge graphs, and semantic search frameworks.
+• Proven ability to design event-driven data pipelines using Databricks, Spark, Flink, or Kafka.
+• Demonstrated experience deploying AI/ML systems in secure, classified, or edge environments.
+• Familiarity with Responsible AI and assurance principles, including bias detection, explainability, human-machine teaming, and hallucination prevention.
+• Experience integrating AI models into simulation, modeling, or operational planning systems is highly desirable.
+• Experience transitioning R&D systems into accredited production environments.
+• Active Secret clearance required; TS/SCI strongly preferred.
+• Strong communication and mentoring skills, with the ability to lead technically while remaining deeply hands-on.
+
+#LI-GH1
+
+#LI-Remote",4 days ago,"['python', 'tensorflow', 'mlflow', 'pytorch']",3

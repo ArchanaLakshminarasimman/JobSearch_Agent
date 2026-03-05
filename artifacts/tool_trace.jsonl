@@ -1,0 +1,1 @@
+{"input_rows": 31, "after_location_filter": 5, "after_skill_filter": 3, "filters_applied": ["location_match_or_remote", "skill_overlap_count >= 2"]}

@@ -1,0 +1,6 @@
+{
+  "skills": ["python", "tensorflow", "pytorch", "sql", "aws"],
+  "preferred_locations": ["texas", "austin", "dallas", "houston"],
+  "years_experience": 4,
+  "min_skill_matches_k": 2
+}

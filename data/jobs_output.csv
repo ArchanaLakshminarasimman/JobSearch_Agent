@@ -1,1412 +1,235 @@
-title,company,location,skills,salary,job_url,description,job_posted_date
-AI Solutions Architect / Field Application Engineer,"Advanced Micro Devices, Inc","Austin, TX","['Python', 'TensorFlow', 'PyTorch']",,https://careers.amd.com/careers-home/jobs/78618?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"WHAT YOU DO AT AMD CHANGES EVERYTHING
-
-At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond. Together, we advance your career.
-
-THE ROLE:
-
-We are looking for an AI enthusiast with strong technical fundamentals and customer-facing aptitude to join AMD as an AI Solutions Architect / Field Application Engineer. This is a frontline, tip-of-the-spear role where you will work closely with customers, internal engineering teams, and ecosystem partners to help deploy, optimize, and scale AI and high-performance workloads on AMD CPU and GPU platforms.
-
-This role blends hands-on systems work, AI workload enablement, and technical program management. You will help customers move from early exploration through proof-of-concept and into production, while acting as a technical bridge between field requirements and internal AMD teams.
-
-THE PERSON:
-
-Does this sound like you? We’d love to talk!
-• Excellent problem-solving, time-management, prioritization, and organizational skills, able to lead complex problems, involving multi-disciplined, multi-functional teams and many priorities at once
-• A standout colleague with excellent collaborative skills, and ability to work independently or as part of a team
-• Outstanding oral and written communication skills and demonstrated success in building strong technical relationships (internal: Sales, Marketing, Engineering and external: OEM)
-• Attention to detail combined with outstanding planning and organizational skills
-
-KEY RESPONSIBILITIES:
-
-Customer & Field Engagement
-• Serve as a technical point of contact for customers, supporting AI and HPC workloads on AMD CPU and GPU platforms.
-• Work directly with customers to understand their use cases, requirements, and constraints, and guide them through solution design and deployment.
-• Deliver technical presentations, demos, and architecture walkthroughs to both technical and non-technical audiences.
-• Program-manage customer opportunities as they grow in complexity, coordinating activities across internal and external stakeholders.
-
-Technical Enablement & Hands-On Work
-• Perform hands-on system bring-up including hardware installation, firmware configuration, OS installation, and driver setup.
-• Deploy and validate open-source AI and HPC software stacks (e.g., Linux, ROCm, AI frameworks, containers).
-• Run functionality, performance, and scalability benchmarks on CPU and GPU workloads.
-• Perform first-level profiling and analysis of applications to identify performance bottlenecks and optimization opportunities.
-• Support AI workloads such as training, inference, and data preprocessing across CPU and GPU platforms.
-
-Architecture & Platform Knowledge
-• Develop working knowledge of AMD CPU and GPU architectures and how they impact real-world workloads.
-• Understand full-stack solutions spanning hardware, system software, drivers, frameworks, and applications.
-• Assist in solution design for on-premises, cloud, and hybrid deployments.
-
-Cross-Functional Collaboration
-• Collaborate closely with engineering, product management, marketing, and sales teams to represent customer needs.
-• Provide structured feedback from the field to help influence product features, documentation, and roadmap decisions.
-• Contribute to internal knowledge sharing, best practices, and team initiatives.
-
-REQUIRED QUALIFICATIONS:
-• Bachelor’s degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field (or equivalent practical experience).
-• Strong interest in AI/ML technologies and a desire to work across hardware and software layers.
-• Hands-on experience with Linux-based systems.
-• Programming experience in one or more of the following: Python, C/C++, Bash.
-• Familiarity with AI frameworks or tools (e.g., PyTorch, TensorFlow, ONNX, Hugging Face, or similar).
-• Strong communication skills with the ability to explain technical concepts clearly.
-• Ability to work effectively in a team-oriented, cross-functional environment.
-
-PREFERRED QUALIFICATIONS:
-• Experience working with GPU computing and/or accelerator-based workloads.
-• Exposure to profiling and performance analysis tools for CPU and GPU workloads.
-• Understanding of computer architecture concepts (CPU pipelines, memory hierarchy, GPU execution models).
-• Experience setting up or working in a lab environment with servers, networking, and storage.
-• Familiarity with cloud platforms such as AWS, Azure, Google Cloud, or Oracle Cloud, including compute instance types and accelerators.
-• Knowledge of containers and orchestration (Docker, Kubernetes).
-• Prior internship, co-op, or project experience in customer-facing or field engineering roles.
-
-What Success Looks Like in This Role
-• Customers are able to successfully deploy and optimize AI/CPU workloads on AMD platforms with your support.
-• You build credibility as a trusted technical advisor internally and externally.
-• You grow quickly in both technical depth and customer engagement skills, taking on increasingly complex opportunities.
-• You actively contribute to a collaborative, high-performing team culture.
-
-LOCATIONS:
-
-Austin, TX but can be flexible
-
-(Hybrid / Onsite as required for customer and lab engagements)
-
-#LI-RF1
-
-#LI-HYBRID
-
-This role is not eligible for visa sponsorship.
-
-Benefits offered are described: AMD benefits at a glance.
-
-AMD does not accept unsolicited resumes from headhunters, recruitment agencies, or fee-based recruitment services. AMD and its subsidiaries are equal opportunity, inclusive employers and will consider all applicants without regard to age, ancestry, color, marital status, medical condition, mental or physical disability, national origin, race, religion, political and/or third-party affiliation, sex, pregnancy, sexual orientation, gender identity, military or veteran status, or any other characteristic protected by law. We encourage applications from all qualified candidates and will accommodate applicants’ needs under the respective laws throughout all stages of the recruitment and selection process.
-
-AMD may use Artificial Intelligence to help screen, assess or select applicants for this position. AMD’s “Responsible AI Policy” is available here.
-
-This posting is for an existing vacancy.",15 days ago
-Sr. Platform AI Engineer,RMS IT SOLUTIONS INC,"Houston, TX",['Python'],65–70 an hour,https://www.simplyhired.com/job/4nY3cd9agrL21zrXYDQzzPlX8UpdRcPEVgZTgHJw0ahMTGB3WU40PA?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Title: Sr. Platform AI Engineer
-
-Location: Houston and Dallas, TX (Hybrid) (Local only)
-
-Duration: 12+ Months C2H
-
-Video Interview
-
-Role Overview
-
-AI Foundry is key here.
-
-What these AI Engineers are doing will be working on the AI Infrastructure platform and then will be assigned to Product service lines within client once they select which use cases they are going to move forward with in terms of ROI with implementing AI tools.
-
-Key Responsibilities
-
-AI Platform Development:
-
-Define, implement, and standardize core components of the enterprise AI platform (AI Foundry).
-
-Establish best practices, frameworks, and reference architectures for AI/ML application development.
-
-Application Engineering:
-
-Build initial applications on the platform (e.g., chatbots, copilots, AI-enabled applications).
-
-Prove out build capabilities that future dev teams will replicate and scale.
-
-Integration & Security:
-
-Work with Copilot Studio and Microsoft Copilot to manage access, identities, and security compliance.
-
-Integrate with enterprise identity management and ensure secure system design.
-
-Team & Collaboration:
-
-Act as a senior IC while collaborating with engineering and product stakeholders.
-
-Contribute to rebuilding a cohesive team and mentoring junior members.
-
-Support cross-functional teams and partner with leadership on adoption strategy.
-
-Required Skills & Experience:
-
-Strong expertise in Python development (core language for AI and data science).
-
-Proven experience with AI/ML platform engineering or enterprise-scale data platforms.
-
-Familiarity with Copilot Studio, Microsoft Copilot, or similar tools for enterprise AI integration.
-
-Knowledge of identity and security integration in enterprise environments.
-
-Background in large enterprise or consulting environments (not early-stage startup only).
-
-Strong IC who can operate independently while collaborating with leadership.
-
-Preferred Qualifications:
-
-Experience building enterprise AI platforms from the ground up.
-
-Familiarity with cloud-based AI services (Azure OpenAI, AWS AI/ML, etc.).
-
-Ability to present technical work clearly to both technical and non-technical stakeholders.
-
-Prior experience in the oil & gas or energy sector is a plus.
-
-Job Type: Contract
-
-Pay: $65.00 - $70.00 per hour
-
-Work Location: In person",22 days ago
-AI Engineer,Relay Human Cloud,"Dallas, TX","['Python', 'TensorFlow', 'PyTorch']",,https://www.relayhumancloud.com/jobs/ai-engineer/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Job Overview
-
-The AI Engineer in the real estate sector plays a pivotal role in designing, developing, and implementing advanced artificial intelligence solutions to optimize property management, valuation, and customer engagement processes. This role involves collaborating closely with data scientists, software developers, and real estate analysts to create predictive models, automate workflows, and enhance decision-making through machine learning and natural language processing technologies. The AI Engineer ensures compliance with relevant data privacy regulations and integrates AI systems with existing real estate platforms to drive innovation and operational efficiency across various business units.
-
-Duties & Responsibilities
-• Design, develop, and deploy AI models and algorithms tailored to real estate applications such as property valuation, predictive analytics, and customer behavior analysis.
-• Collaborate with data scientists, software engineers, and business stakeholders to integrate AI solutions into existing platforms and workflows.
-• Analyze large datasets to extract actionable insights and improve model accuracy and performance.
-• Maintain and optimize AI systems to ensure scalability, reliability, and compliance with industry regulations.
-• Stay current with emerging AI technologies and real estate market trends to recommend innovative solutions.
-• Document AI development processes and provide technical support and training to team members.
-
-Education & Training
-• Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, or a related field; Master’s degree preferred
-• Relevant certifications in AI, machine learning, or data analytics (e.g., TensorFlow Developer Certificate, AWS Certified Machine Learning)
-• Training in real estate technology platforms and data management systems is advantageous
-• Continuous professional development in emerging AI technologies and regulatory compliance related to data privacy and real estate transactions
-
-Knowledge, Skills & Experience
-• Strong understanding of machine learning algorithms, neural networks, and natural language processing techniques
-• Proficiency in programming languages such as Python, R, or Java, and experience with AI frameworks like TensorFlow or PyTorch
-• Knowledge of real estate market dynamics, property valuation models, and transaction processes
-• Familiarity with data privacy laws and ethical considerations in AI applications within real estate
-• Analytical mindset with the ability to translate complex data into actionable insights
-• Excellent problem-solving skills and adaptability to evolving technologies
-• Effective communication skills to collaborate with cross-functional teams including real estate professionals and IT specialists
-• Detail-oriented with a commitment to maintaining data accuracy and system integrity",8 days ago
-Distinguished AI/ML Engineering Lead,Frontier Technology Inc.,"Dallas, TX","['Python', 'TensorFlow', 'MLflow', 'PyTorch']",,https://veterans.usnlx.com/dallas-tx/distinguished-aiml-engineering-lead/D447BD709CCB4B8F9BB6898B87D51797/job/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Overview
-
-Frontier Technology Inc. (FTI) delivers mission-focused solutions to the Department of Defense and Intelligence Community through advanced engineering, digital transformation, and program execution expertise. We help our customers solve complex challenges and achieve mission success by integrating people, process, and technology.
-
-FTI is seeking a Distinguished AI/ML Engineer to serve as a technical leader, architect, and integrator - designing, building, deploying, and sustaining AI systems that transform complex mission data into trusted, explainable insights.
-
-This is a hands-on builder role, not an analytics management position. The ideal candidate is equally comfortable writing model code, standing up ML pipelines, and integrating AI inference services into operational systems within secure environments. The right candidate blends deep AI/ML engineering expertise with system-level architecture leadership and an ability to unify data engineering, simulation modeling, and responsible AI principles into scalable, mission-ready capabilities.
-
-Responsibilities
-• Architect and integrate hybrid AI systems that combine traditional machine learning, deep learning, large language models (LLMs), and retrieval-augmented generation (RAG) pipelines.
-• Design and deploy scalable AI architectures including APIs, microservices, and model-serving frameworks that integrate seamlessly with analytic, simulation, or operational systems.
-• Lead the full AI/ML lifecycle - from data ingestion and feature engineering through training, deployment, and sustainment within secure DoD environments (IL5/IL6, ATO, GovCloud).
-• Engineer event-driven data pipelines and feature stores for both structured and unstructured data, including text, imagery, and simulation outputs.
-• Ensure Responsible AI practices by embedding traceability, explainability, and confidence scoring into deployed systems.
-• Implement and maintain MLOps pipelines (MLflow, Kubeflow, Airflow, Docker/Kubernetes) to support continuous integration, retraining, and drift detection.
-• Transition R&D prototypes into production, optimizing for mission constraints such as limited compute, edge environments, or disconnected operations.
-• Provide technical leadership and mentorship, setting standards for model quality, architectural design, and ethical AI deployment across programs.
-• Collaborate across engineering, data, and modeling teams to unify FTI's AI portfolio, ensuring interoperability and reuse across mission systems.
-• Support proposal and solution development, providing technical inputs for AI/ML architectures, data strategies, and Responsible AI assurance frameworks.
-
-Education/Qualifications
-• *Preferring candidates close to Dayton OH, Chesapeake VA, Huntsville AL, or Colorado Springs CO. Or willing to travel to these locations and customer sites, as needed.
-• Bachelor's degree in Computer Science, Engineering, or a related technical field (Master's or Ph.D. preferred).
-• 10+ years of overall experience in AI/ML development, with 5+ years designing and deploying scalable AI/ML architectures, including at least two full lifecycle implementations (from prototype to operational system).
-• Proficiency in Python, PyTorch, TensorFlow, and modern ML frameworks.
-• Experience designing or deploying systems using vector databases (Milvus, Pinecone, Weaviate), knowledge graphs, and semantic search frameworks.
-• Proven ability to design event-driven data pipelines using Databricks, Spark, Flink, or Kafka.
-• Demonstrated experience deploying AI/ML systems in secure, classified, or edge environments.
-• Familiarity with Responsible AI and assurance principles, including bias detection, explainability, human-machine teaming, and hallucination prevention.
-• Experience integrating AI models into simulation, modeling, or operational planning systems is highly desirable.
-• Experience transitioning R&D systems into accredited production environments.
-• Active Secret clearance required; TS/SCI strongly preferred.
-• Strong communication and mentoring skills, with the ability to lead technically while remaining deeply hands-on.
-
-#LI-GH1
-
-#LI-Remote",4 days ago
-Hiring Gen AI Engineer at Multiple Locations Full Time Only and Onsite,Okaya Inc,"Irving, TX","['Python', 'TensorFlow', 'PyTorch']",,https://us.bebee.com/job/98b855a6d928b4438ff413c081051093?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Hi,
-
-I hope this message finds you well!
-We have an excellent Full-Time opportunity for an Gen AI Engineer based in NEW YORK, NEW JERSEY, TAMPA FL, IRVING TX. If you are interested, please share your details at your earliest convenience.
-
-Role: Gen AI Engineer
-Location: NEW YORK, NEW JERSEY, TAMPA FL, IRVING TX
-Job Description:
-
-Must Have Technical/Functional Skills
-- Strong hands-on Python knowledge
-- Hands-on experience in developing API Development in Python using FastAPI/ Flask framework
-- Working experience in Data Processing, AI enabled workflows using python
-- Knowledge of LLM, Prompt Engineering, RAG Architecture, Agentic AI.
-- Basic knowledge of Hybrid prompting technique
-- Knowledge in Generative AI tools like LangChain, Hugging Face, Llama Index etc.
-
-Good to have:
-- Working experience with Gemini LLM
-- Hands-on knowledge in machine learning frameworks like PyTorch, TensorFlow, Keras
-- Hands-On knowledge on NLP
-- Understanding of model deployment and containerization (Docker).
-- Understanding of version control systems (Git).
-- Awareness of AI compliance, data privacy, and responsible AI principles
-Roles & Responsibilities
-- AI workflow development
-- Prompt engineering
-- Deployment and maintenance of AI models across all environments including Production.
-- Code review, testing and documentation
-- Continuous learning in Generative AI related fields
-
-test",
-Freelance Energy Systems Engineer - AI Trainer,Mindrift,"San Antonio, TX",['Python'],50 an hour,https://www.monster.com/job-openings/energy-systems-engineer-freelance-ai-trainer-san-antonio-tx--5ba9a1c0-93e3-498d-b31d-c0f5f84a75e1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Please submit your CV in English and indicate your level of English proficiency.
-
-Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation isproject-based, not permanent employment.
-
-What this opportunity involves
-
-While each project involves unique tasks, contributors may:
-• Design rigorous energy engineering problems reflecting professional practice;
-• Evaluate AI solutions for correctness, assumptions, and constraints;
-• Validate calculations or simulations using Python (NumPy, Pandas, SciPy);
-• Improve AI reasoning to align with industry-standard logic;
-• Apply structured scoring criteria to multi-step problems.
-
-What we look for
-
-This opportunity is a good fit for energy engineers with an experience in python open to part-time, non-permanent projects. Ideally, contributors will have:
-• Degree in Energy Engineering or related fields, e.g. Electrical Engineering, Power Systems Engineering, Renewable Energy Engineering, Electronics etc.
-• 3+ years of professional energy engineering experience
-• Strong written English (C1/C2)
-• Strong Python proficiency for numerical validation
-• Stable internet connection
-
-Professional certifications (e.g., PE, CEng, EMP, CEM) and experience in international or applied projects are an advantage.
-
-How it works
-
-Apply Pass qualification(s) Join a project Complete tasks Get paid
-
-Project time expectations
-
-For this project, tasks are estimated to require around 10-20 hours per week during active phases, based on project requirements. This is an estimate, not a guaranteed workload, and applies only while the project is active.
-
-Payment
-• Paid contributions, with rates up to $50/hour*
-• Fixed project rate or individual rates, depending on the project
-• Some projects include incentive payments
-• Note: Rates vary based on expertise, skills assessment, location, project needs, and other factors. Higher rates may be offered to highly specialized experts. Lower rates may apply during onboarding or non-core project phases. Payment details are shared per project.",15 days ago
-Production ML Engineer - GenAI & Cloud Ops,NorthPoint Search Group,"Houston, TX",['Python'],150K–190K a year,https://www.jobleads.com/us/job/production-ml-engineer-genai-cloud-ops--houston--e976be6c33a8903c9a804250fa3e5b2e2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"A leading recruitment firm in Houston is seeking an experienced Artificial Intelligence Engineer to design, build, and deploy production-ready AI solutions. You will work with cross-functional teams to operationalize machine-learning models and generative-AI tools. Ideal candidates have over 4 years of AI/ML engineering experience and strong proficiency in Python, ML frameworks, cloud solutions, and excellent communication skills. Salary is $150K – $190K plus bonus.",4 days ago
-Senior AI Data and Evaluation Engineer,Stryker,"Menlo Park, CA","['Python', 'TensorFlow', 'PyTorch']",$116k - $193k salary plus bonus eligible + benefits,https://careers.stryker.com/senior-ai-data-and-evaluation-engineer/job/84B121D6A94DEF7D9FDB3FDFB5EB5EAC?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"What You Will Do:
-We are looking for an experienced and highly skilled Senior AI Data and Validation Engineer. A successful candidate will be responsible for both dry and wet lab experiments for AI functionality acquiring datasets, developing labeling guidelines, and preparing dataset for AI model development. Also, candidate will be responsible for developing methods and processes for scientific evaluation of AI/ML models used in medical devices, ensuring compliance with all applicable FDA guidelines and regulations. This role is crucial for maintaining the safety, effectiveness, and quality of AI-enabled medical devices throughout their product lifecycle from initial training to final validation. The engineer will contribute to the design, execution, and analysis of validation studies, ensuring that the devices perform predictably and reliably for their intended use and across all relevant demographic groups., placing a strong emphasis on comprehensive data management practices, including data collection, processing, annotation, storage, and use. This includes ensuring data integrity, quality, and representativeness to mitigate potential biases and demonstrate the safety, effectiveness, and quality of AI-enabled medical devices throughout their lifecycle.
-
-What you will do:
+Job Title,Company,Location,Required Skills,Years of Experience Required,Shortened Job Description,Date Posted,URL
+Artificial Intelligence (AI) Engineer,Robert Half,"Tampa, FL","TensorFlow, PyTorch, Machine Learning, Scikit-learn, Keras",2-4 years,"We are looking for a skilled Artificial Intelligence (AI) Engineer to join our team in Tampa, Florida. This role offers the opportunity to design and implement innovative AI solutions while collaborating with cross-functional teams to drive impactful results. As a Contract to permanent position, this role provides a pathway to long-term growth and development within our organization.Responsibilities:• Build, train, and refine machine learning models using frameworks such as TensorFlow, PyTorch, Scikit-Learn, and Keras.• Integrate AI-driven solutions into existing on-premises applications to enhance functionality and performance.• Explore and experiment with large language models (LLMs) and agent-based coding tools to optimize internal automation and analytics workflows.• Process, engineer, and evaluate data from diverse internal sources, including structured and unstructured datasets.• Collaborate with teams across departments to ensure compliance with Criminal Justice Information Systems (CJIS) and Personally Identifiable Information (PII) standards.• Partner with analysts, investigators, and IT staff to identify opportunities where AI can provide operational improvements.• Participate in coding reviews and testing processes to ensure high-quality deliverables.• Stay updated on emerging AI technologies and prototype new tools while adhering to data governance standards.• Contribute to the continuous improvement of AI systems and processes by identifying areas for innovation and optimization.
+Develop and deploy machine learning models for predictive analytics.
+Work with large datasets to build scalable AI solutions.
+Collaborate with cross-functional teams to improve data pipelines.
+Implement deep learning algorithms using Python frameworks.",2026-03-04,https://www.roberthalf.com/us/en/job/tampa-fl/artificial-intelligence-ai-engineer/01070-0013395122-usen?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Applied AI Engineer-Vice President,JPMC Candidate Experience page,"Delaware, OH","Python, Machine Learning, AWS",5+ years,"As Applied AI Engineer-Vice President at JPMorganChase within the Consumer & Community Banking Machine Learning, you are an integral part of an agile team that works to enhance, build, and deliver trusted market-leading technology products in a secure, stable, and scalable way. Drive significant business impact through your capabilities and contributions, and apply deep technical expertise and problem-solving methodologies to tackle a diverse array of challenges that span multiple technologies and applications.
+• Regularly provides technical guidance and direction to support the business and its technical teams, contractors, and vendors
+• Develops secure and high-quality production code, and reviews and debugs code written by others
+• Drives decisions that influence the product design, application functionality, and technical operations and processes
+• Serves as a function-wide subject matter expert in one or more areas of focus
+• Actively contributes to the engineering community as an advocate of firmwide frameworks, tools, and practices of the Software Development Life Cycle
+• Influences peers and project decision-makers to consider the use and application of leading-edge technologies
+• Drive innovation in machine learning solutions, ensuring scalability, flexibility, and future-proof architecture",2026-03-04,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/210694885?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Platform Engineering Manager,Allstate,"Remote, OR","Python, AWS, Data Science",8+ years,"At Allstate, great things happen when our people work together to protect families and their belongings from life's uncertainties. And for more than 90 years, our innovative drive has kept us a step ahead of our customers' evolving needs. From advocating for seat belts, air bags and graduated driving laws, to being an industry leader in pricing sophistication, telematics, and, more recently, device and identity protection.
+Allstate's Data & Analytics Technology team is seeking an AI Platform Engineering Manager to lead a high-performing engineering team responsible for building, scaling, and operating enterprise-grade Generative AI platforms. In this role, you'll provide both people leadership and technical direction across GenAI platform architecture, cloud-native services (Azure), Large Language Model (LLM) enablement, MLOps/LLMOps, and modern Agile delivery practices.
+You will shape the foundational capabilities that enable secure, scalable, and responsible AI adoption across the enterprise. You'll drive platform strategy, influence architectural decisions, and partner closely with product, data science, security, and business teams to accelerate innovation while ensuring reliability, governance, and operational excellence.
+• Lead, coach, and develop a team of platform and AI engineers, fostering a culture of technical excellence, ownership, and continuous improvement.
+• Provide hands-on technical leadership and architectural guidance for GenAI platform services, including LLM orchestration, prompt management, vector search, embeddings, and model integration.
+• Define and evolve the GenAI platform roadmap to support enterprise use cases, balancing speed of innovation with scalability, security, and cost efficiency.
+• Drive adoption of cloud-native and Azure-based architectures, including containerization, Kubernetes, CI/CD, infrastructure-as-code, and observability.
+• Establish and mature LLMOps/MLOps practices, including model lifecycle management, monitoring, evaluation, versioning, and responsible AI controls.",2026-03-05,"https://www.ziprecruiter.com/c/Allstate/Job/AI-Platform-Engineering-Manager/-in-Remote,OR?jid=e9d46ce68d36baab&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+Senior AI Data and Evaluation Engineer,Stryker,"Menlo Park, CA","Python, TensorFlow, PyTorch, Machine Learning, Data Analysis, Scikit-learn, Statistics",2-4 years,"We are looking for an experienced and highly skilled Senior AI Data and Validation Engineer. A successful candidate will be responsible for both dry and wet lab experiments for AI functionality acquiring datasets, developing labeling guidelines, and preparing dataset for AI model development. Also, candidate will be responsible for developing methods and processes for scientific evaluation of AI/ML models used in medical devices, ensuring compliance with all applicable FDA guidelines and regulations. This role is crucial for maintaining the safety, effectiveness, and quality of AI-enabled medical devices throughout their product lifecycle from initial training to final validation. The engineer will contribute to the design, execution, and analysis of validation studies, ensuring that the devices perform predictably and reliably for their intended use and across all relevant demographic groups., placing a strong emphasis on comprehensive data management practices, including data collection, processing, annotation, storage, and use. This includes ensuring data integrity, quality, and representativeness to mitigate potential biases and demonstrate the safety, effectiveness, and quality of AI-enabled medical devices throughout their lifecycle.
 • Perform dataset collection, develop, synthesis, generation, preparing datasets for AI development, stress testing and validation.
 • Execute web lab experiments that interact with human blood samples with good laboratory practice.
 • Create detailed validation plans, protocols, and reports for AI-enabled medical device software functions encompassing both performance validation and model evaluation.
 • Perform Data Operation such as management of data used in both the development and validation of AI models, ensuring the quality, diversity, and independence of datasets . This involves assessing data representativeness, addressing potential biases, and ensuring the appropriate separation of training and test datasets
 • Conduct comprehensive risk assessment for AI models, considering potential and unintended biases, limitations, and cybersecurity vulnerabilities
 • Conduct rigorous performance validation studies, analyzing performance across different subgroups of the intended user population .
-• Perform analysis to address transparency and bias throughout the device lifecycle, from design to post-market surveillance . This includes evaluating whether a device benefits all relevant demographic groups similarly and incorporating transparency into device design
-• Stay abreast of the latest FDA guidelines, regulations, and industry best practices related to AI model validation in medical devices.
-
-Minimum Qualifications (Required):
-• Bachelor's Degree in Computer Science, Machine Learning, Electrical Engineering, Mathematics, Statistics, Bioengineering or related field, 2+ years of work experience required.
-• OR Master's Degree in the above fields
-
-Preferred Qualifications (Strongly desired):
-• 2+ years of experience in medical device R&D, preferably AI-enabled devices.
-• Fluent in commercial data analysis tools or similar scripting and statistical language for data analysis, Python preferred.
-• Experience in the development, evaluation and validation of AI models, specifically within the medical device or healthcare industry. This experience including one or more of the following R&D life cycle: Data Acquisition and preprocessing and labeling, model training and tuning, AI Model evaluation and performance, bias detection and mitigation, risk assessment, and QMS documentation
-• Experience in Statistics and descriptive data analysis to help develop data-driven scientific rigor to AI model validation process, including experience with one or more of the following: confidence intervals development, power analysis, statistical tests, etc.
-• Entry level knowledge with AI/ML frameworks such as PyTorch, OpenCV, TensorFlow, scikit-learn etc. for model training and development, testing and validation.
-• Experience with commercial Data Operation tools
-• General knowledge of the healthcare market and competitors.
-• $116k - $193k salary plus bonus eligible + benefits. Individual pay is based on skills, experience, and other relevant factors.",6 days ago
-Principal AI Engineer,Diverse Lynx,"Des Moines, IA",[],,https://www.talentify.io/job/principal-ai-engineer-des-moines-iowa-us-diverse-lynx-26-04864?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Job Title: Principal AI Engineer
-Location: Des Moines, IA (Onsite)
-Job Type: Full Time
-
-Job Description:
-Must Have Technical/Functional Skills
-Seeking a highly accomplished Principal AI Engineer to lead the design, architecture, and delivery of enterprise scale AI and Machine Learning solutions. This role requires deep technical expertise in AI/ML, strong architectural vision, hands-on leadership, and the ability to drive AI strategy across the organization. The ideal candidate has extensive experience with advanced ML systems, GenAI/LLM solutions, and end to end AI platform development.
-
-Key Responsibilities
-AI Strategy & Technical Leadership
-• Define and drive the organization's AI roadmap, architecture, and long-term technical vision.
-• Lead and mentor AI/ML engineers, data scientists, and cross-functional teams.
-• Evaluate emerging technologies and guide adoption of GenAI, LLMs, MLOps frameworks, and AI platforms.
-
-AI/ML Architecture & Innovation
-• Architect scalable, high-performance machine learning and GenAI solutions for NLP, CV, predictive analytics, and automation.
-• Design and optimize LLM-powered systems, including RAG pipelines, fine-tuned models, and enterprise AI assistants.
-• Develop reusable AI frameworks, components, and internal toolkits to accelerate organization-wide AI development.
-
-End-to-End AI System Development
-• Oversee full lifecycle: data architecture, feature engineering, experimentation, training, validation, deployment, and monitoring.
-• Build large-scale, cloud-native AI systems using Azure/AWS/GCP.
-• Establish standards for model quality, reliability, interpretability, and governance.
-
-MLOps & Platform Engineering
-• Architect robust MLOps pipelines-CI/CD, model versioning, drift detection, automated retraining, monitoring.
-• Lead the development of AI platforms supporting multiple business teams and workloads.
-• Ensure production environments meet performance, scalability, and security requirements.
-
-Diverse Lynx LLC is an Equal Employment Opportunity employer. All qualified applicants will receive due consideration for employment without any discrimination. All applicants will be evaluated solely on the basis of their ability, competence and their proven capability to perform the functions outlined in the corresponding role. We promote and support a diverse workforce across all levels in the company.",5 days ago
-"AI Infrastructure Engineer - GoLang, Kubernetes, Dockers, Linux - 8-12 years",Duo Security,"Ann Arbor, MI",['Python'],,https://www.purpose.jobs/discover/companies/duo-security/jobs/62906470-ai-infrastructure-engineer-golang-kubernetes-dockers-linux-8-12-years?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Meet the Team
-
-We are an innovation team on a mission to transform how enterprises harness AI. Operating with the agility of a startup and the focus of an incubator, we’re building a tight-knit group of AI and infrastructure experts driven by bold ideas and a shared goal: to rethink systems from the ground up and deliver breakthrough solutions that redefine what's possible — faster, leaner, and smarter.
-
-We thrive in a fast-paced, experimentation-rich environment where new technologies aren’t just welcome — they’re expected. Here, you'll work side-by-side with seasoned engineers, architects, and thinkers to craft the kind of iconic products that can reshape industries and unlock entirely new models of operation for the enterprise.
-
-If you're energized by the challenge of solving hard problems, love working at the edge of what's possible, and want to help shape the future of AI infrastructure — we'd love to meet you.
-
-Impact
-
-Cisco is seeking an experienced and innovative Control Plane Engineer to develop the control plane for the next-generation AI infrastructure. This role focuses on designing and implementing scalable, reliable, and efficient control plane components to manage AI workloads. The ideal candidate will have a strong background in microservices architecture, Kubernetes, and distributed systems, along with expertise in modern programming languages and cloud-native technologies.
-
-As AI Control Plane Engineer your work will have a significant impact on:
-
-• Enabling seamless orchestration and management of AI workloads across distributed environments.
-
-• Improving the reliability, scalability, and performance of AI control plane services.
-
-• Ensuring operational simplicity and ease of debugging for control plane services.
-
-• Driving innovation in control plane architecture to improve efficiency and performance of AI infrastructure.
-
-Your contributions will empower Cisco to deliver best-in-class AI infrastructure solutions and help customers scale AI workloads with confidence.
-
-Key Responsibilities:
-
-• Design and implement control plane components using Golang AND Python,
-
-• Leverage Kubernetes (K8s) concepts, CRDs, and operator patterns (e.g., Kubebuilder) to build control plane services.
-
-• Develop scalable and highly available (HA) microservices that span across regions, ensuring reliability at scale.
-
-• Build and maintain GRPC, REST APIs, and CLI tools for seamless integration and control of AI infrastructure.
-
-• Address operational challenges of running applications as SaaS, focusing on ease of deployment and lifecycle management.
-
-• Establish and follow best practices for release management, including CI/CD pipelines and version control hygiene.
-
-• Design and implement strategies for live upgrades to minimize downtime and ensure service continuity.
-
-• Develop and implement telemetry collection mechanisms using eBPF and other tools to provide insights into system performance and health.
-
-• Define and monitor SLA/SLO metrics to ensure the reliability of control plane services.
-
-• Design and manage stateful applications, ensuring high performance and reliability of underlying databases.
-
-• Build systems with debuggability in mind, simplifying troubleshooting and remediation for operational teams.
-
-• Collaborate with other teams to ensure control plane compatibility with GPU/CUDA-related technologies.
-
-Minimum Qualifications:
-
-• Proficiency in Golang and Python.
-
-• Strong expertise in Kubernetes (K8s), including CRDs, the operator pattern, and tools like Kubebuilder and Helm.
-
-• Experience with API design and implementation (GRPC, REST APIs, and CLI).
-
-• Proven track record in designing and scaling highly available microservices across regions. Strong understanding of distributed systems architecture and fundamentals.
-
-• Familiarity with telemetry tools and SLA/SLO monitoring for large-scale systems.
-
-• Strong debugging skills and experience building systems with easy remediation capabilities.
-
-• Passion for learning and staying updated on the latest trends in AI infrastructure and cloud-native technologies.
-
-• Bachelor’s degree+ and relevant 7+ years of Engineering work experience.
-
-Preferred Qualifications:
-
-• Proficiency in programming languages such as C++, Golang.
-
-• Hands-on experience with eBPF for collecting insights and optimizing system performance.
-
-• Knowledge of GPU/CUDA technologies and their integration into infrastructure systems.
-
-• Knowledge of release management best practices, including versioning and rollback mechanisms.
-
-• Familiarity with SaaS operational models and challenges.
-
-Why Cisco?
-
-At Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint.
-
-Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere.
-
-We are Cisco, and our power starts with you.",
-LowCode AI Engineer Key Personnel,Right Seat,"Washington, DC",[],,https://www.wayup.com/i-j-Low-Code-AI-Engineer-Key-Personnel-Right-Seat-248205843999245/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Low-Code AI Engineer (Key Personnel)
-
-Role Summary
-
-Drive applied AI initiatives from prototype to production with rigor and speed. Serve as a hands-on technical enabler for our client by rapidly designing, configuring, and deploying low-code / no-code AI-enabled solutions that accelerate business transformation while meeting Federal Agency Responsible AI requirements. Bridge mission users, AI developers, data scientists, and governance stakeholders to enable secure, explainable, and repeatable AI adoption across ITA directorates.
-
-Key Responsibilities
-• Design and configure low-code AI solutions, workflows, and automations aligned to ITA mission use cases.
-• Integrate AI/ML services—predictive analytics, NLP, and GenAI components—into low-code platforms.
-• Prototype and support pilots and MVPs under the AI COE framework, iterating quickly within governance guardrails.
-• Translate business requirements into scalable low-code implementations in close collaboration with mission users.
-• Implement model explainability, auditability, and governance hooks in accordance with Federal AI policy.
-• Support the full AI lifecycle: development, testing, deployment, monitoring, and continuous iteration.
-• Align solutions with OCIO enterprise architecture, cybersecurity standards, data governance, and privacy controls.
-• Document designs, workflows, configurations, and user guidance to enable repeatable adoption and scale.
-
-Required Qualifications
-• Bachelor’s degree in Computer Science, Information Systems, Engineering, or a related field—or equivalent experience.
-• 5+ years of application development experience, including 3+ years using low-code / no-code platforms.
-• Demonstrated experience with low-code platforms (e.g., Power Platform, ServiceNow, Appian, Mendix, OutSystems, Salesforce).
-• Experience integrating AI/ML services (APIs, models, cognitive services).
-• Familiarity with data pipelines, APIs, and cloud services.
-• Understanding of Responsible AI principles, model transparency, and human-in-the-loop design.
-• U.S. Citizenship with the ability to obtain and maintain a Public Trust (Moderate Risk) or equivalent clearance; future Secret/TS-SCI needs.
-• Availability for on-site collaboration in the National Capital Region (NCR), as required.
-
-Nice to Have
-• Experience working in federal IT environments.
-• Prior experience supporting Federal AI governance frameworks.
-• Experience within OCIO-led modernization efforts.
-• Background in AI COE, data labs, or enterprise AI enablement.
-• Azure DevOps, Power Platform, Power Apps, Microsoft Copilot Studio.
-• Migration experience from IaaS to PaaS and SaaS.
-
-Work Location
-• Work Location Initial, 30-day transition period - On-site full-time at the customer's Washington DC, location.
-• Post-transition – hybrid 65% Contractor-site / 35% On-site at customer Washington DC location.
-
-About RightSeat.AI
-
-RightSeat.AI accelerates responsible AI adoption for innovators across the federal government, commercial enterprises, and mission-critical environments. We unite mission-savvy advisors with pragmatic builders to deliver secure AI systems, measurable impact, and workforce transformation.
-
-Our portfolio spans:
-• AI Strategy & Design
-• AI Workshops
-• AI Implementation
-• AI Talent Solutions
-
-Why Join RightSeat.AI
-• Make real-world impact with trustworthy AI on mission-critical problems across federal and commercial sectors.
-• Grow with a championship mindset—high agency, preparation, resilience, and stretch opportunities.
-• Thrive in an ego-free, honest culture where compassionate honesty and diverse perspectives let the best ideas win.
-• Own outcomes with integrity—take action, lead with intention, and enjoy the journey while winning together.
-
-Benefits
-
-We offer a competitive benefits package designed to support your health and work–life balance. This includes comprehensive medical, dental, and vision coverage for you and your family; generous paid time off for vacation, personal days, and sick leave; as well as observed government holidays.
-
-Equal Opportunity Employer Statement
-
-RightSeat and our client are equal opportunity employers. We consider all qualified applicants without regard to any protected characteristic. We are committed to an inclusive workplace built on respect, integrity, and equal opportunity.","This includes comprehensive medical, dental, and vision coverage for you and your family; generous paid time off for vacation, personal days, and sick leave; as well as observed government holidays"
-AI Engineer with API Testing and Python or Typescript,"Pyramid Consulting, Inc.",North Carolina,[],140K a year,https://tallo.com/jobs/technology/artificial-intelligence-engineer/nc/mecklenburg/ai-engineer-with-api-testing-and-python-or-3bbd6bcb506b/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,This job listing in Mecklenburg - NC has been recently added. Tallo will add a summary here for this job shortly.,21 days ago
-Google ADK AI Engineer,Infosys Limited Digital,"Tustin, CA","['Python', 'SQL']","104,153–173,693 a year",https://www.theladders.com/job/google-adk-ai-engineer-infosys-tustin-ca_83249472?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Job details
-
-Work Location
-
-Austin, TX, Cupertino, CA
-
-State / Region / Province
-
-California, Texas
-
-Country
-
-USA
-
-Skills
-
-Technology|Cloud Platform|Google Big Data
-
-Domain
-
-Delivery
-
-Interest Group
-
-Infosys Limited
-
-Company
-
-ITL USA
-
-Requisition ID
-
-138697BR
-
-Job description
-
-Infosys is seeking Google ADK AI Engineer, in this role, you will interface with key stakeholders and apply your technical proficiency across different stages of the Software Development Life Cycle including Requirements Elicitation, Application Architecture definition and Design. You will play an important role in creating the high-level design artifacts. You will also deliver high quality code deliverables for a module, lead validation for all types of testing and support activities related to implementation, transition, and warranty. You will be part of a learning culture, where teamwork and collaboration are encouraged, excellence is rewarded, and diversity is respected and valued.
-
-Candidate must be located within commuting distance of Sunnyvale, CA or Austin, TX or be willing to relocate to these locations. This position may require travel within the US.
-
-Required Qualifications:
-• Bachelor's degree or foreign equivalent required from an accredited institution. Will also consider three years of progressive experience in the specialty in lieu of every year of education.
-• Candidates authorized to work for any employer in the United States without employer-based visa sponsorship are welcome to apply. Infosys is unable to provide immigration sponsorship for this role at this time.
-• At least 7 years of Information Technology experience.
-• Strong programming skills in Python and applied experience with a range of LLMs.
-• Expert in applying and extending AI agent frameworks (Google ADK, LangChain, etc.).
-• Hands-on experience developing, deploying, and operating AI agents in production.
-• Experience deploying AI systems in large-scale, hybrid environments with a focus on performance and reliability.
-• Experience in writing SQL
-Preferred Qualifications:
-• A portfolio of deployed agentic systems that have delivered significant, measurable impact.
-• Experience in evaluation frameworks for AI agents.
-• Proven years of software development or machine learning experience.
-• Proven expertise in optimizing AI agents for latency, scalability, and cost.
-• Experience in Big data would be an added advantage
-• A track record of thought leadership or contributions to the field of agentic AI.
-• Advanced degree with Master's or above in in area of quantitative discipline such as Statistics, Applied Math, machine learning, Operations Research, Computer Science, Engineering or Physics or a related field
-• Good understanding of Agile software development frameworks
-• Strong communication and Analytical skills
-• Ability to work in teams in a diverse, multi-stakeholder environment comprising of Business and Technology teams
-• Experience and desire to work in a global delivery environment
-The job may entail extensive travel. The job may also entail sitting as well as working at a computer for extended periods of time. Candidates should be able to effectively communicate by telephone, email, and face to face.
-
-Estimated annual compensation range for candidate based in the below locations will be -
-Sunnyvale, CA - $104,153 to $173,693
-
-Along with competitive pay, as a full-time Infosys employee you are also eligible for the following benefits :-
-• Medical/Dental/Vision/Life Insurance
-• Long-term/Short-term Disability
-• Health and Dependent Care Reimbursement Accounts
-• Insurance (Accident, Critical Illness , Hospital Indemnity, Legal)
-• 401(k) plan and contributions dependent on salary level
-• Paid holidays plus Paid Time Off
-About Us
-Infosys is a global leader in next-generation digital services and consulting. We enable clients in more than 50 countries to navigate their digital transformation. With over four decades of experience in managing the systems and workings of global enterprises, we expertly steer our clients through their digital journey. We do it by enabling the enterprise with an AI-powered core that helps prioritize the execution of change. We also empower the business with agile digital at scale to deliver unprecedented levels of performance and customer delight. Our always-on learning agenda drives their continuous improvement through building and transferring digital skills, expertise, and ideas from our innovation ecosystem.
-
-Infosys provides equal employment opportunities to applicants and employees without regard to race; color; sex; gender identity; sexual orientation; religious practices and observances; national origin; pregnancy, childbirth, or related medical conditions; status as a protected veteran or spouse/family member of a protected veteran; or disability.",Paid holidays plus Paid Time Off
-AI Engineer,Cognizant,"Carson City, NV","['Python', 'TensorFlow', 'PyTorch', 'SQL']",Salary and Other Compensation:,https://veterans.usnlx.com/carson-city-nv/ai-engineer/4B06793EA52E4808BE1706D84D5B6655/job/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Position Overview
-
-Cognizant is seeking a highly skilled and innovative AI Engineer to join our AI & Data Science team. The ideal candidate will have exposure in Python, and SQL and will be responsible for data exploration and AI development. This role involves designing and developing scalable AI solutions and data pipelines for structured, semi-structured, and unstructured data, enabling advanced analytics and intelligent automation across the organization.
-
-Key Responsibilities
-• Build, train, and deploy machine learning and deep learning models, including Generative AI (e.g., LLMs, diffusion models) and Agentic AI solutions.
-• Perform data exploration, feature engineering, and statistical analysis to support model development.
-• Ingest, process, and analyze structured (e.g., relational databases), semi-structured (e.g., JSON, XML), and unstructured data (e.g., text, images, logs) from diverse sources using Python, SQL
-• Collaborate with data scientists, engineers, and business stakeholders to understand requirements and deliver impactful AI solutions.
-• Develop and maintain technical documentation, data dictionaries, and model cards.
-• Monitor, troubleshoot, and optimize AI models and data workflows for performance and scalability.
-• Ensure compliance with data governance, security, and privacy policies.
-• Stay current with the latest advancements in AI, Generative AI, and Agentic AI technologies.
-• Familiarity with MLOps practices
-
-Required Skills & Qualifications
-• A bachelor's or master's degree in computer science, data science, artificial intelligence, or a related discipline
-• A portfolio of personal projects, academic work, or contributions to open-source projects that demonstrate your AI skills.
-• Exposure in programming skills in Python and SQL
-• Good problem-solving, analytical, and communication skills, with the ability to articulate technical concepts to both technical and non-technical stakeholders
-• Knowledge with cloud AI/ML platforms (e.g., AWS SageMaker, Azure ML, GCP Vertex AI) and Agentic frameworks (Langgraph, Lang chain, Crew.ai etc.)
-• Hands-on experience with at least one AI/ML frameworks (e.g., TensorFlow, PyTorch, Hugging Face)
-• Understanding of core machine learning concepts, algorithms, and models (e.g., supervised vs. unsupervised learning, regression, classification, clustering)
-• Solid understanding of Generative AI (e.g., LLMs, GANs) and Agentic AI concepts
-• Familiarity with essential libraries for data science and machine learning (e.g., Pandas, NumPy, scikit-learn)
-• Knowledge of containerization and CI/CD pipelines (e.g., Docker, Kubernetes)
-• Understanding of data security, encryption, and compliance best practices
-• Ability to work independently and collaboratively in a fast-paced environment
-
-Location
-
-New hires will be hired at the Cognizant office in Plano, TX or Teaneck, NJ, where you will work alongside other experienced Cognizant associates delivering technology solutions. Applicants must be willing to relocate to this major geographic area. While we attempt to honor candidate location preferences, business needs and position availability will determine final location assignment.
-
-Start Date
-
-New hires will start in January or February 2026 . While we will attempt to honor candidate start date preferences, business need and position availability will determine final start date assignment. Exact start date will be communicated with enough time for you to plan effectively.
-
-Salary and Other Compensation:
-
-Applications are accepted on an ongoing basis.
-
-The annual salary for this position is $65,000.00 depending on experience and other qualifications of the successful candidate. This position is also eligible for Cognizant’s discretionary annual incentive program, based on performance and subject to the terms of Cognizant’s applicable plans.
-
-Why Choose Us?
-
-Cognizant delivers solutions that draw upon the full power and scale of our associates. You will be supported by high-caliber experts and employ some of the most advanced and patented capabilities. Our associate’s diverse backgrounds offer multifaceted perspectives and fuel new ways of thinking. We encourage lively discussions which inspire better results for our clients.
-
-Benefits
-
-Cognizant offers the following benefits for this position, subject to applicable eligibility requirements:
-• Medical/Dental/Vision/Life Insurance
-• Paid holidays plus Paid Time Off
-• 401(k) plan and contributions
-• Long-term/Short-term Disability
-• Paid Parental Leave
-• Employee Stock Purchase Plan
-
-Disclaimer
-
-The hourly rate, other compensation, and benefits information is accurate as of the date of this posting. Cognizant reserves the right to modify this information at any time, subject to applicable law.
-
-Work Authorization
-
-Due to the nature of this position, Cognizant cannot provide sponsorship for U.S. work authorization (including participation in a CPT/OPT program) for this role.
-
-Cognizant is always looking for top talent. We are searching for candidates to fill future needs within the business. This job posting represents potential future employment opportunities with Cognizant. Although the position is not currently available, we want to provide you with the opportunity to express your interest in future employment opportunities with Cognizant. If a job opportunity that you may be qualified for becomes available in the future, we will notify you. At that time you can determine whether you would like to apply for the specific open position. Thank you for your interest in Cognizant career opportunities.
-
-Cognizant is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law.",Paid holidays plus Paid Time Off
-"Space AI Engineer — ML​/LLM, Simulations & Systems",Northrop Grumman Corp. (AU),"Virginia, MN",[],60K–80K a year,https://www.learn4good.com/jobs/virginia/minnesota/engineering/4896445459/e/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"An established industry player is seeking an innovative Artificial Intelligence Engineer to join their dynamic team. In this role, you will manage the full AI model lifecycle, from data preparation to deployment, focusing on cutting-edge machine learning techniques. This position offers the opportunity to work on groundbreaking projects that contribute to national defense and space exploration. Join a culture that values curiosity and collaboration, where your contributions will help shape the future of technology.
-
-If you are passionate about AI and eager to tackle complex challenges, this is the perfect opportunity for you.
-#J-18808-Ljbffr",4 days ago
-AI Machine Learning Engineer,Children's Healthcare of Atlanta,"Brookhaven, GA","['Python', 'TensorFlow', 'PyTorch', 'SQL']",,https://careers.choa.org/us/en/job/R-32994/AI-Machine-Learning-Engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Note: If you are CURRENTLY employed at Children's and/or have an active badge or network access, STOP here. Submit your application via Workday using the Career App (Find Jobs).
-
-Work Shift
-Day
-
-Work Day(s)
+• Perform analysis to address transparency and bias throughout the device lifecycle, from design to post-market surveillance . This includes evaluating whether a device benefits all relevant demographic groups similarly and incorporating transparency into device design",2026-02-25,https://careers.stryker.com/senior-ai-data-and-evaluation-engineer/job/84B121D6A94DEF7D9FDB3FDFB5EB5EAC?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Senior Security Artificial Intelligence Engineer,Atlas,"San Angelo, TX",Python,8+ years,"Senior Security AI Engineer
+We are seeking a Senior Security AI Engineer to design and build AI-enabled security solutions and automations across enterprise security domains, including security operations, cloud and infrastructure security, identity and access management, and application security.
+This role is focused on hands-on engineering and solution delivery. The successful candidate will work on complex security challenges, determine the appropriate use of AI, automation, or traditional engineering approaches, and implement secure, production-grade solutions in real-world environments.
+AI-Enabled Security Engineering
+• Design and build AI-assisted security solutions, including agent-style workflows, decision services, and intelligent automations.
+• Translate complex or ambiguous security problems into engineered, production-ready solutions.
+• pply sound engineering judgment to determine when AI, automation, or deterministic logic is most appropriate.
+Systems Integration & Automation",2026-03-05,https://jobs.kget.com/jobs/senior-security-artificial-intelligence-engineer-san-angelo-texas/2650539795-2/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Engineer,Relay Human Cloud,"Dallas, TX","Python, TensorFlow, PyTorch, Machine Learning, NLP, AWS, Data Science, Neural Networks",2-4 years,"The AI Engineer in the real estate sector plays a pivotal role in designing, developing, and implementing advanced artificial intelligence solutions to optimize property management, valuation, and customer engagement processes. This role involves collaborating closely with data scientists, software developers, and real estate analysts to create predictive models, automate workflows, and enhance decision-making through machine learning and natural language processing technologies. The AI Engineer ensures compliance with relevant data privacy regulations and integrates AI systems with existing real estate platforms to drive innovation and operational efficiency across various business units.
+Duties & Responsibilities
+• Design, develop, and deploy AI models and algorithms tailored to real estate applications such as property valuation, predictive analytics, and customer behavior analysis.
+• Collaborate with data scientists, software engineers, and business stakeholders to integrate AI solutions into existing platforms and workflows.
+• Analyze large datasets to extract actionable insights and improve model accuracy and performance.
+• Maintain and optimize AI systems to ensure scalability, reliability, and compliance with industry regulations.
+• Stay current with emerging AI technologies and real estate market trends to recommend innovative solutions.
+• Document AI development processes and provide technical support and training to team members.",2026-02-23,https://www.relayhumancloud.com/jobs/ai-engineer/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Solutions Architect / Field Application Engineer,"Advanced Micro Devices, Inc","Austin, TX","Python, TensorFlow, PyTorch, AWS",2-4 years,"WHAT YOU DO AT AMD CHANGES EVERYTHING
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond. Together, we advance your career.
+We are looking for an AI enthusiast with strong technical fundamentals and customer-facing aptitude to join AMD as an AI Solutions Architect / Field Application Engineer. This is a frontline, tip-of-the-spear role where you will work closely with customers, internal engineering teams, and ecosystem partners to help deploy, optimize, and scale AI and high-performance workloads on AMD CPU and GPU platforms.
+This role blends hands-on systems work, AI workload enablement, and technical program management. You will help customers move from early exploration through proof-of-concept and into production, while acting as a technical bridge between field requirements and internal AMD teams.
+Does this sound like you? We’d love to talk!
+• Excellent problem-solving, time-management, prioritization, and organizational skills, able to lead complex problems, involving multi-disciplined, multi-functional teams and many priorities at once
+• A standout colleague with excellent collaborative skills, and ability to work independently or as part of a team
+• Outstanding oral and written communication skills and demonstrated success in building strong technical relationships (internal: Sales, Marketing, Engineering and external: OEM)",2026-02-16,https://careers.amd.com/careers-home/jobs/78618?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Software Engineer – Forward Deployed AI (New Grad),Promise,"Oakland, CA","Python, Data Analysis, AWS",2-4 years,"Promise modernizes how government agencies and utilities support people in financial difficulty. We build technology that makes it simple for residents to receive benefits, engage with assistance programs, set up flexible payment plans, and stay on track—while helping agencies increase efficiency, recover revenue, and deliver services with dignity. Our mission is to transform public systems so they work better for everyone, especially the most vulnerable.
+Our team includes experts from companies like Palantir, Google, Stripe , and esteemed government leaders. We work hard and believe deeply in what we do. We're looking for excellent people to build innovative, resilient technology.
+Backed by over $50 million in funding from top investors – such as Reid Hoffman, Howard Schultz, Michael Seibel, Y Combinator, 8VC, The General Partnership, First Round Capital, Kapor Capital, XYZ Ventures, and Bronze Investments – Promise has been recognized as one of Fast Company's ""World's Most Innovative Companies of 2022,” “Forbes Next Billion-Dollar Startups 2024,” and Y Combinator’s #1 GovTech startup.
+We’re looking for a mission-driven engineer who wants to make real-world impact—fast.
+At Promise, we help low-income families catch up on bills and access the financial relief they deserve. Our technology connects governments, utilities, and people—turning complex systems into simple, dignified experiences.
+As a Software Engineer – Forward Deployed AI, you’ll sit at the intersection of software engineering, customer engagement, and applied AI. You’ll work hands-on with our partners to bring AI-powered solutions to life—building integrations, automations, and data workflows that help deliver public aid faster and more equitably.
+This is a role for someone who loves to build, experiment, and collaborate directly with customers. You’ll see your code make a difference on day one—and you’ll learn how to bridge deep tech and human impact.
+• Deploy with purpose: Work hand-in-hand with public agencies and utilities to integrate Promise’s technology into real-world systems.",2026-03-06,https://jobs.ashbyhq.com/Promise/f0a30718-faf0-4a34-8759-0d6335fa365a?ashby_jid=2fd873ec-cab4-4958-9bb3-035bcdc86e8e&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Machine Learning Engineer,Children's Healthcare of Atlanta,"Brookhaven, GA","Python, TensorFlow, PyTorch, SQL, Machine Learning, Scikit-learn, AWS, Spark, Data Science, Data Engineering",2-4 years,"Note: If you are CURRENTLY employed at Children's and/or have an active badge or network access, STOP here. Submit your application via Workday using the Career App (Find Jobs).
 Friday, Monday, Thursday, Tuesday, Wednesday
-
-Shift Start Time
-8:00 AM
-
-Shift End Time
-
-5:00 PM
-
-Worker Sub-Type
-
-Regular
-
 Children’s is one of the nation’s leading children’s hospitals. No matter the role, every member of our team is an essential part of our mission to make kids better today and healthier tomorrow. We’re committed to putting you first, and that commitment is at the heart of our company culture: People first. Children always. Find your next career opportunity and make a difference doing what you love at Children’s.
-
-Job Description
-
 The AI Machine Learning Engineer bridges the gap between data science and implementation. They support data scientists and clinical informaticists in the development, deployment and maintenance of production-grade applications that leverage Machine Learning (ML) and Artificial Intelligence (AI). They partner with clinicians, subject matter experts, analytics developers, researchers, and data engineers to ensure that the delivered solutions provide actionable real-time insights that are in line with the system’s clinical, financial and operational goals. They work closely with analytics leaders and business partners to bring the latest advances in ML and AI systems and processes to advance Children’s overall analytics.
-
-Experience
 • Must be local and able to work hybrid
 • Must be US Citizen or Green Card Holder
 • 2 years of experience in a Machine Learning Engineering, Data Science or Data Engineering role
-• 1 year of experience in implementing machine learning algorithms in a production environment or applying software development lifecycle principles to analytics
-
-Preferred Qualifications
-• Experience developing software and data infrastructure to support the validation and operationalization of predictive models, including tools to support analysis, model. optimization, drift detection, model versioning, deployment and monitoring of model performance and features.
-• Experience with model training and inference in common machine learning libraries and frameworks (scikit-learn, H2O, Tensorflow, PyTorch, Datarobot).
-• Experience working with healthcare data (payer or provider) in a HIPAA regulated environment.
-• Epic certification or badges in Cogito, Cognitive Computing Platform, Chronicles and Interconnect.
-• Azure Certifications in Data Fundamentals, AI Fundamentals, Data Science or Data Engineering
-
-Education
-• Bachelor’s degree in Information Systems, Data Science, Machine Learning, Computer Science, Industrial Engineering, or Analytics.
-• Master’s degree in Information Systems, Data Science, Machine Learning, Computer Science, Industrial Engineering, or Analytics or four years of industry experience in lieu of Master’s degree
-
-Certification Summary
-• No professional certifications required.
-
-Knowledge, Skills and Abilities
-• Familiarity with electronic health records (e.g., Epic, Cerner), ERP (e.g., Workday), or other business systems used at Children’s.
-• Familiarity with cloud computing (Azure, AWS, Google Cloud) with focus on machine learning and data science tools (Databricks, Snowflake, Azure ML).
-• Familiarity with leveraging open-source foundation large language models to build custom domain-specific applications.
-• Working knowledge of machine learning concepts such as feature engineering, hyperparameter tuning, bias and variance tradeoff, model and data drift, and common metrics to evaluate model performance.
-• Knowledge of data structure and data modelling principles and ability to efficiently ingest and process large datasets using Python, SQL, PySpark, and Scala.
-• Knowledge of software development methodologies and architecture including API web services.
-• Skilled at writing robust, production-grade code for application in predictive analytics (e.g.,Python, R, Java, Scala).
-• Ability to reduce complexity and apply coding standards and best practices to data and machine learning pipelines, including code packaging, unit testing, data validation, containerization, automation, and CI/CD.
-• Ability to create effective technical documentation and communicate requirements to business partners and vendors.
-• Ability to work and provide coaching in agile, iterative frameworks, as well as develop in shared coding environments and collaborate with other developers using source control tools (i.e. Git).
-
-Job Responsibilities
-• Works closely with data scientists, data engineers and software engineers to develop and optimize reproducible and reusable pipelines for model training, validation, and inference.
-• Monitors and troubleshoots AI and ML systems to ensure high availability, performance and reliability.
-• Partners with subject matter experts and other non-technical stakeholders to understand their needs and effectively capture clinical and business system workflows when designing AI solutions.
-• Develops and improves Children’s model development lifecycle by defining technical standards while reducing unnecessary complexity.
-• Leads code reviews and debugging sessions as well as mentors and develops data scientists and analytics developers to improve code quality.
-• Follows technical guidelines and best practices for project management, source control, documentation, and responsible and ethical AI.
-• Collaborates with enterprise architects, analytics platform services and other technical leaders to create and maintain an up-to-date machine learning architecture roadmap.
-• Partners with researchers on translational projects that are aligned with quality and operational goals, ensuring appropriate technical standards and regulatory compliance are followed.
-• Contributes to organizational knowledge by participating in internal knowledge shares and seminars, research conferences, and online learning.
-
-Children’s Healthcare of Atlanta is an equal opportunity employer committed to providing equal employment opportunities to all qualified applicants and employees without regard to race, color, sex, religion, national origin, citizenship, age, veteran status, disability or any other characteristic covered by applicable law.
-
-Primary Location Address
-
-1575 Northeast Expy NE
-
-Job Family
-
-Business Intelligence",13 days ago
-"AI/ML Engineer Job in New York, United States",Virtusa,"New York, NY","['Python', 'TensorFlow', 'PyTorch', 'SQL']",,https://www.virtusa.com/careers/us/new-york/ai-ml/ai-ml-engineer/creq240656?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"We are looking for an experienced Data Scientist with strong expertise in AI/ML, Generative AI, LLMs, NLP, and MLOps. The ideal candidate will lead solution design, predictive analytics, and time-series modeling initiatives while driving innovation in deep learning and enterprise AI deployments.
-Key Responsibilities
-AI/ML & Generative AI Development
-
-Design and implement advanced ML models, including LLMs and RAG-based NLP for enterprise applications.
-
-Develop generative AI solutions for automation, personalization, and content generation.
-
-Solution Design & Architecture:
-
-Lead end-to-end AI solution design, ensuring scalability, security, and compliance.
-
-Collaborate with stakeholders to align AI strategies with business objectives.
-
-Predictive Analytics & Time Series Modeling:
-
-Build predictive models for forecasting and anomaly detection using time-series data.
-
-Apply statistical and deep learning techniques for trend analysis and optimization.
-
-Deep Learning & NLP:
-
-Implement advanced DL architectures for image, text, and multimodal data.
-
-Develop NLP pipelines for text classification, entity recognition, and conversational AI.
-
-MLOps & Deployment:
-
-Establish robust MLOps frameworks for model lifecycle management, CI/CD, and monitoring.
-
-Deploy AI models on cloud platforms (AWS, Azure) ensuring high availability and cost efficiency.
-
-Leadership & Team Management:
-
-Lead cross-functional teams, mentor junior data scientists, and drive best practices in AI development.
-
-Strong proficiency in Python, R, SQL, and ML/DL frameworks (TensorFlow, PyTorch).
-
-Hands-on experience with LLMs, Generative AI, NLP, and MLOps tools.
-
-Expertise in time-series modeling, predictive analytics, and deep learning architectures.
-
-Familiarity with cloud platforms (AWS, Azure) and containerization (Docker, Kubernetes).
-
-Excellent communication and leadership skills.
-
-Master or Ph.D. in Computer Science, Data Science, AI/ML, or related field.
-Preferred Qualifications
-Experience with AI governance and model validation frameworks.
-
-Certifications in AWS/Azure AI services.",
-AI / ML Engineer,JSR Tech Consulting,New Jersey,['Python'],,https://www.simplyhired.com/job/sgslTQdEyJNy21TOWqNh7OHo4_hBgxy8a48-JzeRRRq3Nenq1nW8CQ?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Long term, contract to hire position with a major investment firm in Newark, NJ.
-hybrid in Newark, 3 days / week.
-
-The need is for several strong AI/ML engineers. With experience spanning POC, model design to deployment in a large enterprise environment. GenAI, AWS, strong Python coding skills.
-
-Requisition for Lead Machine Learning Engineer (Generative AI Focus)
-Position Overview: We are seeking a highly skilled and experienced Senior Machine Learning Engineer to join our dynamic team. In the rapidly evolving world of Generative AI (GenAI), this role demands not only traditional machine learning expertise but also a deep understanding of GenAI-specific challenges. The ideal candidate will be a pivotal bridge between the theoretical capabilities of GenAI models and their practical application in production environments. We are looking for someone who can ensure our GenAI solutions are innovative, reliable, scalable, secure, and cost-effective.
-
-Key Responsibilities:
-• Model Deployment & Maintenance: Focus on deploying, monitoring, and maintaining GenAI models in production, ensuring they function reliably in real-world settings.
-• Data Engineering: Build and maintain efficient data pipelines and storage solutions that support model operations.
-• Infrastructure Management: Utilize cloud platforms (AWS, Azure, GCP) for model deployment, containerization (Docker), orchestration (Kubernetes), and infrastructure as code (Terraform/CloudFormation).
-• DevOps & Automation: Develop CI/CD pipelines, manage version control (Git), and automate deployment processes for seamless operational efficiency.
-• Security & Monitoring: Implement secure coding practices, authentication, authorization, and set up robust monitoring and alerting systems for both infrastructure and model performance.
-• Generative AI Expertise: Deep understanding of LLMs, GenAI architectures, frameworks like Hugging Face, prompt engineering, and specialized infrastructure for GenAI workloads.
-• Advanced Techniques: Apply advanced GenAI techniques like Retrieval-Augmented Generation (RAG), hallucination monitoring, and human-in-the-loop systems.
-• Agent Development: Design and develop agent and multi-agent systems using frameworks like LangChain, enabling them to interact with external APIs and tools efficiently.
-• Cost Optimization: Implement strategies to manage and reduce the operational costs associated with GenAI deployments.
-
-Qualifications:
-• Bachelor's degree in computer science/Engineering, data science, or a related field. Master's degree preferred
-• At least five plus years' experience as a machine learning engineer, deploying models in production
-• Strong proficiency in Python and software engineering principles.
-• Solid understanding of machine learning fundamentals and model lifecycle management.
-• Experience with cloud platforms, containerization, and infrastructure management.
-• Familiarity with DevOps practices and automation tools.
-• Expertise in GenAI frameworks, prompt engineering, and model serving.
-• Ability to manage GPU/TPU resources and optimize model serving frameworks.
-• Experience in developing agentic systems and multi-agent architectures.
-• Proven track record in cost optimization in AI deployments.
-• Experience working in fast paced environment and independent worker
-
-Impact & Purpose: We are committed to attracting the best and brightest talent who are driven by impact and purpose. The Senior Machine Learning Engineer will play a crucial role in advancing our GenAI capabilities, pushing the boundaries of innovation while ensuring practical application and scalability. If you are passionate about transforming theoretical AI models into impactful real-world solutions, we invite you to join our team.
-
-#LI-TI1",
-AI/ML Engineer,Purple Drive Technologies,"Dublin, OH","['Python', 'SQL']",,https://us.bebee.com/job/c558388ae71a46cc28b00b2e33827ef2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Role : AI/ML Engineer
-
-Location: Dublin, OH
-
-Duration: 6 months
-
-Skills - Azure Cognitive Services integration - Databricks and SQL Server - Offline Open-Weight Model Usage - Databricks Foundational model Integration - Claude API implementation a plus - Third-party pre-trained NLP libraries - Python and NLP frameworks (spaCy, Hugging Face, NLTK) - Healthcareclinical text processingExperience - 5 years AIML engineering - Clinical NLP and healthcare data extraction experience - LLM fine-tuning and prompt engineering - Deployment to Production",
-AI Engineer - Experienced Associate,Pwc,"Kansas City, MO",['Python'],140K a year,https://us.experteer.com/career/view-jobs/ai-engineer-experienced-associate-kansas-city-mo-usa-56320879?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Industry/Sector
-Not Applicable
-
-Specialism
-Oracle
-
-Management Level
-Associate
-
-Job Description & Summary
-At PwC, our people in business application consulting specialise in consulting services for a variety of business applications, helping clients optimise operational efficiency. These individuals analyse client needs, implement software solutions, and provide training and support for seamless integration and utilisation of business applications, enabling clients to achieve their strategic objectives.
-
-In Oracle data and analytics at PwC, you will utilise Oracle's suite of tools and technologies to work with data and derive insights from it. You will be responsible for tasks such as data collection, data cleansing, data transformation, data modelling, data visualisation, and data analysis using Oracle tools like Oracle Database, Oracle Analytics Cloud, Oracle Data Integrator, Oracle Data Visualization, and Oracle Machine Learning.
-
-Driven by curiosity, you are a reliable, contributing member of a team. In our fast-paced environment, you are expected to adapt to working with a variety of clients and team members, each presenting varying challenges and scope. Every experience is an opportunity to learn and grow. You are expected to take ownership and consistently deliver quality work that drives value for our clients and success as a team. As you navigate through the Firm, you build a brand for yourself, opening doors to more opportunities.
-
-Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:
-• Apply a learning mindset and take ownership for your own development.
-• Appreciate diverse perspectives, needs, and feelings of others.
-• Adopt habits to sustain high performance and develop your potential.
-• Actively listen, ask questions to check understanding, and clearly express ideas.
-• Seek, reflect, act on, and give feedback.
-• Gather information from a range of sources to analyse facts and discern patterns.
-• Commit to understanding how the business works and building commercial awareness.
-• Learn and apply professional and technical standards (e.g. refer to specific PwC tax and audit guidance), uphold the Firm's code of conduct and independence requirements.
-
-The Opportunity
-
-As part of the Oracle Data and Analytics team you will engage in the development of innovative AI solutions that drive business impact. As an Associate you will focus on learning and contributing to projects while developing your skills and knowledge to deliver quality work. This position provides an exciting opportunity to work with advanced technologies and frameworks, allowing you to enhance your technical knowledge and contribute to impactful projects.
-
-Responsibilities
-
-- Collaborate with team members on innovative technology projects
-
-- Engage in learning opportunities to enhance technical skills
-
-- Analyze data to inform project decisions and strategies
-
-- Maintain awareness of industry trends and advancements
-
-- Build relationships within the team to foster collaboration
-
-What You Must Have
-
-- Bachelor's Degree
-
-- At least 2 years of experience
-
-What Sets You Apart
-
-- Certification(s) preferred: AWS Certified Solutions Architect, AWS Data Engineer, Google Professional Cloud Architect, Oracle Cloud Infrastructure OCI, GCP Data Engineer Microsoft Certified: Azure Solutions Architect Expert, Azure Data Engineer Associate, Snowflake Core, Snowflake Databricks Data Engineer Associate
-
-- Proven experience in Python and AI solutions
-
-- Demonstrating proficiency in modular, scalable applications
-
-- Hands-on experience with AI orchestration frameworks
-
-- Understanding of cloud-native application deployment
-
-- Knowledge of data pipelines and integration patterns
-
-Travel Requirements
-Up to 80%
-
-Job Posting End Date
-
-The salary range for this position is: $63,000 - $140,000. Actual compensation within the range will be dependent upon the individual's skills, experience, qualifications and location, and applicable employment laws. All hired individuals are eligible for an annual discretionary bonus. PwC offers a wide range of benefits, including medical, dental, vision, 401k, holiday pay, vacation, personal and family sick leave, and more. To view our benefits at a glance, please visit the following link: https://pwc.to/benefits-at-a-glance
-
-As PwC is anequal opportunity employer, all qualified applicants will receive consideration for employment at PwC without regard to race; color; religion; national origin; sex (including pregnancy, sexual orientation, and gender identity); age; disability; genetic information (including family medical history); veteran, marital, or citizenship status; or, any other status protected by law.
-
-PwC does not intend to hire experienced or entry level job seekers who will need, now or in the future, PwC sponsorship through the H-1B lottery, except as set forth within the following policy: https://pwc.to/H-1B-Lottery-Policy.
-
-Learn more about how we work: https://pwc.to/how-we-work
-
-For only those qualified applicants that are impacted by the Los Angeles County Fair Chance Ordinance for Employers, the Los Angeles' Fair Chance Initiative for Hiring Ordinance, the San Francisco Fair Chance Ordinance, San Diego County Fair Chance Ordinance, and the California Fair Chance Act, where applicable, arrest or conviction records will be considered for Employment in accordance with these laws. At PwC, we recognize that conviction records may have a direct, adverse, and negative relationship to responsibilities such as accessing sensitive company or customer information, handling proprietary assets, or collaborating closely with team members. We evaluate these factors thoughtfully to establish a secure and trusted workplace for all.
-
-Applications will be accepted until the position is filled or the posting is removed, unless otherwise set forth on the following webpage. Please visit this link for information about anticipated application deadlines: https://pwc.to/us-application-deadlines",6 days ago
-Principal Applied AI Engineer,Humana,"New York, NY","['Python', 'TensorFlow', 'PyTorch']","$172,200 - $236,900 per year",https://www.themuse.com/jobs/jpmorganchase/principal-applied-ai-ml-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Become a part of our caring community and help us put health first
-Become a key driver in shaping the future of AI-powered healthcare. We are looking for a Principal Applied AI Engineer, a technical leader who thrives in ambiguous, high-impact environments and is motivated by solving real problems with pragmatic, elegant, and scalable solutions. This position reports into the AI platform team, ensuring close alignment with platform strategy and delivery. It is for someone who wants autonomy, influence, and the responsibility of setting a high bar for engineering excellence.
-
-Become a key driver in shaping the future of AI-powered healthcare. We are looking for a Principal Applied AI Engineer, a technical leader who thrives in ambiguous, high-impact environments and is motivated by solving real problems with pragmatic, elegant, and scalable solutions. This position reports into the AI platform team, ensuring close alignment with platform strategy and delivery. It is for someone who wants autonomy, influence, and the responsibility of setting a high bar for engineering excellence.
-
-WhatYou'llDo
-• Lead the design and build of advanced generative AI systems,spanning LLM-powered applications, multi-agent workflows, RAG, and domain-specific reasoning engines.
-• Architect and own robust APIs and platform capabilities that bring AI toreal businessworkflows at enterprise scale.
-• Drive the engineering of high-quality data,feature, and evaluation pipelines that support reliable and continuously improving AI behavior.
-• Partner with data scientists, platform engineers, and product leaders to transform conceptual ideas into resilient, testable, observable production systems.
-• Set engineering standards and elevate team culture, emphasizing clarity, craftsmanship, iteration, and objective measures of excellence.
-• Mentor other engineers and guide teams through complex technical decision-making.
-• Serve as a thought leader on the practical application of generative AI technologies, emerging patterns, and their fit within our ecosystem.
-• Champion observability, measurement, and operational excellence, ensuring deployed systems are trustworthy, maintainable, andhigh-performing.
-• Stay at the forefront of AI/ML advancements and help the organization understand the right time,and the right way, to adoptnew technologies.
-• The successful candidate will help drive key business outcomes, including measurable improvements in healthcare delivery and member satisfaction.
-
-Use your skills to make an impact
-
+• 1 year of experience in implementing machine learning algorithms in a production environment or applying software development lifecycle principles to analytics",2026-02-18,https://careers.choa.org/us/en/job/R-32994/AI-Machine-Learning-Engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Gen AI Engineer,AceStack LLC,"Edison, NJ","Python, TensorFlow, PyTorch, Machine Learning, NLP, Keras",2-4 years,"Job Title: Gen AI Engineer
+Location - Irving, TX / Tampa, FL / Edison, NJ
+Must Have Technical/Functional Skills
+- Strong hands-on Python knowledge
+- Hands-on experience in developing API Development in Python using FastAPI/ Flask framework
+- Working experience in Data Processing, AI enabled workflows using python
+- Knowledge of LLM, Prompt Engineering, RAG Architecture, Agentic AI.
+- Basic knowledge of Hybrid prompting technique",2026-03-04,https://lensa.com/job-v1/acestack-llc/edison-nj/data-scientist/20ca2c7f8557961b44e85c7ecf099c56?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+"Lead AI Engineer (AI Foundations, LLM Core and Agentic AI)",Capital One,"San Francisco, CA (+4 others)","Python, PyTorch, Machine Learning, AWS",3-5 years,"Lead AI Engineer (AI Foundations, LLM Core and Agentic AI)
+At Capital One, we are creating responsible and reliable AI systems, changing banking for good. For years, Capital One has been an industry leader in using machine learning to create real-time, personalized customer experiences. Our investments in technology infrastructure and world-class talent — along with our deep experience in machine learning — position us to be at the forefront of enterprises leveraging AI. From informing customers about unusual charges to answering their questions in real time, our applications of AI & ML are bringing humanity and simplicity to banking. We are committed to continuing to build world-class applied science and engineering teams to deliver our industry leading capabilities with breakthrough product experiences and scalable, high-performance AI infrastructure. At Capital One, you will help bring the transformative power of emerging AI capabilities to reimagine how we serve our customers and businesses who have come to love the products and services we build.
+The Intelligent Foundations and Experiences (IFX) team is at the center of bringing our vision for AI at Capital One to life. We work hand-in-hand with our partners across the company to advance the state of the art in science and AI engineering, and we build and deploy proprietary solutions that are central to our business and deliver value to millions of customers. Our AI models and platforms empower teams across Capital One to enhance their products with the transformative power of AI, in responsible and scalable ways for the highest leverage impact.
+• Partner with a cross-functional team of engineers, research scientists, technical program managers, and product managers to deliver AI-powered products that change how our associates work and how our customers interact with Capital One.
+• Design, develop, test, deploy, and support AI software components including foundation model training, large language model inference, similarity search, guardrails, model evaluation, experimentation, governance, and observability, etc.
+• Leverage a broad stack of Open Source and SaaS AI technologies such as AWS Ultraclusters, Huggingface, VectorDBs, Nemo Guardrails, PyTorch, and more.
+• Invent and introduce state-of-the-art LLM optimization techniques to improve the performance — scalability, cost, latency, throughput — of large scale production AI systems.
+• Contribute to the technical vision and the long term roadmap of foundational AI systems at Capital One.",2026-03-06,https://www.capitalonecareers.com/job/new-york/lead-ai-engineer-ai-foundations-llm-core-and-agentic-ai/1732/87914720832?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Senior AI Infrastructure Engineer,WEXWEXUS,"Seattle, WA (+5 others)","Python, Machine Learning, AWS",2-4 years,"This is a remote position; however, the candidate must reside within 30 miles of one of the following locations: Portland, ME; Boston, MA; Chicago, IL; Dallas, TX; San Francisco Bay Area, CA; and Seattle/WA.
+We are the backbone of the AI organization, building the high-performance compute foundation that powers our generative AI and machine learning initiatives. Our team bridges the gap between hardware and software, ensuring that our researchers and data scientists have a reliable, scalable, and efficient platform to train and deploy models. We focus on maximizing GPU utilization, minimizing inference latency, and creating a seamless ""paved road"" for AI development.
+How You’ll Make an Impact
+You are a systems thinker who loves solving hard infrastructure challenges. You will architect the underlying platform that serves our production AI workloads, ensuring they are resilient, secure, and cost-effective. By optimizing our compute layer and deployment pipelines, you will directly accelerate the velocity of the entire AI product team, transforming how we deliver AI at scale.
+• Platform Architecture: Design and maintain a robust, Kubernetes-based AI platform that supports distributed training and high-throughput inference serving.
+• Inference Optimization: Engineer low-latency serving solutions for LLMs and other models, optimizing engines (e.g., vLLM, TGI, Triton) to maximize throughput and minimize cost per token.
+• Compute Orchestration: Manage and scale GPU clusters on Cloud (AWS) or on-prem environments, implementing efficient scheduling, auto-scaling, and spot instance management to optimize costs.
+• Operational Excellence (MLOps): Build and maintain ""Infrastructure as Code"" (Terraform/Ansible) and CI/CD pipelines to automate the lifecycle of model deployments and infrastructure provisioning.",2026-03-04,https://careers.wexinc.com/us/en/job/R19227/Senior-AI-Infrastructure-Engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+"AI Engineer, AI Services",AHEAD,Anywhere,"Python, AWS, Data Engineering",2-4 years,"AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation.
+At AHEAD, we prioritize creating a culture of belonging, where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to speak up, make change, and drive the culture at AHEAD.
+We are an equal opportunity employer, and do not discriminate based on an individual's race, national origin, color, gender, gender identity, gender expression, sexual orientation, religion, age, disability, marital status, or any other protected characteristic under applicable law, whether actual or perceived.
+We embrace all candidates that will contribute to the diversification and enrichment of ideas and perspectives at AHEAD.
+The AI Engineer is a hands-on builder who develops and deploys agentic AI solutions for AHEAD’s clients. You will work on multi-agent workflows, retrieval pipelines, and system integrations that automate real business processes like document handling, SDLC tasks, service desk actions, reporting, and decision support.
+This role focuses on implementing and improving components within larger agentic systems. You will collaborate closely with senior engineers, solution managers, and client teams to translate ideas into working automations. It is an ideal role for someone eager to deepen their skills in applied AI, workflow orchestration, and enterprise integration.
+• Agentic Solution Development
+• Build and customize agents using frameworks such as LangChain, LangGraph, Autogen, CrewAI, or LlamaIndex.",2026-03-06,https://www.indeed.com/viewjob?jk=52818406a1b1b7a3&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Engineer III - Blue Ring,"Blue Origin Personnel, LLC",United States,"Python, TensorFlow, PyTorch, Machine Learning, AWS, Data Engineering, Neural Networks",5+ years,"Application close date: Applications will be accepted on an ongoing basis until the requisition is closed. At Blue Origin, we envision millions of people living and working in space for the benefit of Earth. We’re working to develop reusable, safe, and low-cost space vehicles and systems within a culture of safety, collaboration, and inclusion. Join our team of problem solvers as we add new chapters to the history of spaceflight! The role is part of the In-Space Systems business unit, which is focused on addressing two of the most compelling challenges in spaceflight today: space infrastructure and increasing mobility on-orbit. Blue Ring is Blue Origin's multi-mission space mobility platform, and this team is building the next generation of intelligent ground systems that will redefine how satellite fleets are operated—moving beyond manual monitoring and reactive processes. We are seeking an AI Engineer III to join the Blue Ring software team. You will help develop and deliver the AI and machine learning capabilities embedded in Blue Ring's ground system, spanning multi-agent monitoring, predictive anomaly detection, conversational knowledge retrieval, and AI-assisted decision-making that enable a small operations team to manage an entire satellite fleet. This role requires a hands-on engineer with deep expertise across the full AI/ML development lifecycle, from building multi-agent systems and retrieval-augmented generation pipelines to training and deploying time-series ML models on real spacecraft telemetry. Role and Responsibilities: As a key member of the Blue Ring AI/ML engineering team, you will build, deploy, and iterate on AI/ML systems that serve as the intelligence layer for Blue Origin's satellite fleet operations. Working within the architectural direction set by the team lead, you will translate system designs into production-ready implementations and contribute technical recommendations that shape the platform's evolution. You will be expected to: Multi-Agent System Development: Implement and optimize multi-agent systems that coordinate across telemetry analysis, anomaly detection, flight dynamics, and mission planning domains Build and maintain agent orchestration frameworks that integrate with LLM services and ground system services for reliable agent execution with observability and memory Develop and deploy RAG pipelines over flight manuals, operations procedures, design documents, and historical log files Manage vector database infrastructure, embedding pipelines, and retrieval strategies to deliver accurate answers to operator queries Implement human-in-the-loop decision workflows where agents present investigation plans and remediation options for operator approval Develop confidence scoring and validation systems for AI recommendations Deploy containerized AI services on AWS with infrastructure-as-code, CI/CD pipelines, observability, and automated testing Support on-call rotations and drive root-cause analysis for production issues Model Development (Post-training and Time-series Analysis) Develop anomaly detection models that identify telemetry deviations beyond threshold-based monitoring Train and deploy sequence-based models for failure prediction on telemetry data Build automated model retraining pipelines that incorporate operator feedback and new flight data Explore compressed models for resource-constrained deployment scenarios Required Qualifications: Able to work onsite in one of our Kent, WA, Renton, WA, or Reston, VA offices. Bachelor's or Master's degree in Computer Science, Machine Learning, Electrical Engineering, or a related field 5+ years of professional software development experience with a focus on AI/ML applications in production environments Proficiency in Python and at least one AI/ML framework (PyTorch, TensorFlow) Hands-on experience building and deploying multi-agent systems, agentic AI workflows, or LLM-based applications in production Experience designing and operating RAG pipelines, including vector databases, embedding models, and retrieval strategies Experience with time-series ML models (RNNs, LSTMs, Transformers) for anomaly detection or forecasting on sensor/telemetry data Experience with cloud platforms (AWS preferred), containerization (Docker, Kubernetes), and CI/CD pipeline implementation Knowledge of professional software engineering practices including code reviews, source control, automated testing, and operational excellence Strong analytical and problem-solving skills with attention to detail Excellent written and verbal communication skills for documentation and cross-team collaboration Preferred Qualifications: Experience with AWS Bedrock, SageMaker, or equivalent managed AI/ML services Experience with Databricks or similar platforms for large-scale data engineering and ML model training Familiarity with spacecraft operations, satellite telemetry, or aerospace systems Experience with reinforcement learning, including multi-agent RL, deep Q-networks, or policy gradient methods Experience with graph neural networks for network optimization or topology-aware problems Background in model compression, quantization, or edge deployment for resource-constrained environments Experience with real-time data streaming systems (Kafka, Kinesis) and high-frequency data ingestion Understanding formal verification, safety-critical systems, or graduated autonomy frameworks Experience building observability and audit systems for AI decision pipelines in regulated or mission-critical domains Research publications in machine learning, multi-agent systems, or applied AI, and/or open-source contributions Compensation Range for: WA applicants is $164,652.00 - $230,512.80 Other site ranges may differ Culture Statement Don’t meet all desired requirements? Studies have shown that some people are less likely to apply to jobs unless they meet every single desired qualification. At Blue Origin, we are dedicated to building an authentic workplace, so if you’re excited about this role but your past experience doesn’t align perfectly with every desired qualification in the job description, we encourage you to apply anyway. You may be just the right candidate for this or other roles. Export Control Regulations Applicants for employment at Blue Origin must be a U.S. citizen or national, U.S. permanent resident (i.e. current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum. Background Check Required for all positions: Blue’s Standard Background Check Required for Certain Job Profiles: Defense Biometric Identification System (DBIDS) background check if at any time the role requires one to be on a military installation Required for Certain Job Profiles: Drivers who operate Commercial Motor Vehicles with a Gross Vehicle Weight (GVW), Gross Vehicle Weight Rating (GVWR) or combination of power unit and trailer that meets or exceeds 10,001 lbs. and/or transports placardable amounts of hazardous materials by ground in any vehicle on a public road while in commerce, may be subject to additional Federal Motor Carrier Safety Regulations including: Driver Qualification Files, Medical Certification (obtained before onboarding), Road Test, Hours of Service, Drug and Alcohol Testing (CDL drivers only), vehicle inspection requirements, CDL requirements (if applicable) and hazardous materials transportation/shipping training. Required for certain Job Profiles: Ability to obtain and maintain Merchant Mariner Credential, which includes pre-employment and random drug testing as well as DOT physical Benefits Benefits include: Medical, dental, vision, basic and supplemental life insurance, paid parental leave, short and long-term disability, 401(k) with a company match of up to 5%, and an Education Support Program. Paid Time Off: Up to four (4) weeks per year based on weekly scheduled hours, and up to 14 company-paid holidays. Dependent on role type and job level, employees may be eligible for benefits and bonuses based on the company's intent to reward individual contributions and enable them to share in the company's results, or other factors at the company's sole discretion. Bonus amounts and eligibility are not guaranteed and subject to change and cancellation. Please check with your recruiter for more details. Equal Employment Opportunity Blue Origin is proud to be an Equal Opportunity/Affirmative Action Employer and is committed to attracting, retaining, and developing a highly qualified and dedicated work force. Blue Origin hires and promotes people on the basis of their qualifications, performance, and abilities. We support the establishment and maintenance of a workplace that fosters trust, equality, and teamwork. We provide all qualified applicants for employment and employees with equal opportunities for hire, promotion, and other terms and conditions of employment, regardless of their race, color, religion, sex, sexual orientation, gender identity, national origin/ethnicity, age, physical or mental disability, genetic factors, military/veteran status, or any other status or characteristic protected by federal, state, and/or local law. Blue Origin will consider for employment qualified applicants with criminal histories in a manner consistent with applicable federal, state, and local laws, including the Washington Fair Chance Act, the California Fair Chance Act, the Los Angeles Fair Chance in Hiring Ordinance, and other applicable laws. For more information on “Know Your Rights,” please see here. Affirmative Action and Disability Accommodation Applicants wishing to receive information on Blue Origin’s Affirmative Action Plans, or applicants requiring a reasonable accommodation in order to participate in the application and/or interview process, please contact us at EEOCompliance@blueorigin.com. Please note this is a publicly managed inbox. Please do not include any personal medical information in your request. California Applicant Privacy Notice If you are a California resident, please reference the CA Applicant Privacy Notice here. We’re committed to building the road to space so our children can build the future. We are a mission-driven company focused on ideas and innovation, and encourage fresh perspectives from bold voices. At Blue, our team is building the future as their unique selves. Thank you for your interest in working at Blue Origin! Blue Origin was founded with a vision to enable a future where millions of people are living and working in space to benefit Earth. In order to preserve Earth, Blue Origin believes in the need to enable humanity to expand, explore, find new energy and material resources, and move industries that stress Earth into space. Blue Origin believes it has an important role in building a road to space and lowering the cost of getting there. At Blue Origin, we’re working on this today by developing fully reusable launch vehicles and systems that are safe, reliable and affordable. Every launch vehicle is designed for human spaceflight from the beginning and able to ferry payloads to space.
+Develop and deploy machine learning models for predictive analytics.
+Work with large datasets to build scalable AI solutions.
+Collaborate with cross-functional teams to improve data pipelines.
+Implement deep learning algorithms using Python frameworks.",2026-02-20,https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/AI-Engineer-III---Blue-Ring_R60897?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Engineer,Atexo,"Doral, FL","Python, TensorFlow, PyTorch, SQL, Machine Learning, Data Analysis, AWS, Data Science",3-5 years,"Holland America Line has been exploring the world since 1873. Our ships offer innovative features and enriching experiences focused on destination exploration and personalized travel, inviting guests to savor the journey.
+We are looking for an AI Engineer. The AI Engineer is responsible for designing, developing, and deploying machine learning models and AI-driven solutions to enhance crew management analytics and operational efficiency. This role involves close collaboration with data reporting teams, IT, and business stakeholders to identify opportunities for automation and predictive insights. The ideal candidate will have strong programming skills, experience with ML frameworks, and a passion for solving complex problems with data.
+• Develop and maintain AI/ML models for crew analytics and scheduling optimization
+• Collaborate with cross-functional teams to identify AI opportunities and gather requirements
+• Deploy models into production and monitor performance
+• Conduct data analysis and preprocessing to support model development
+• Document processes and ensure compliance with data governance standards
+• Scope: This role supports global crew operations and analytics across HAL and Seabourn brands, impacting both shore and fleet operations.",2026-02-28,https://lensa.com/job-v1/atexo/doral-fl/game-engineer/98ec13cee502c31fb58b97560607d63b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Principal AI/ML Engineer,VirtualVocations,"Whittier, CA","Python, SQL, Data Science",7+ years,"A company is looking for a Principal AI / ML Engineer - Remote.
+Lead the design, development, and maintenance of AI / ML models for disease progression and patient engagement programs
+Collaborate with business partners to understand requirements and propose effective solutions
+Develop and manage the Data Science and Engineering roadmap while ensuring high-quality execution and scalability
 Required Qualifications
-• Bachelor's orMaster's in Computer Science, Engineering, or a related quantitative field.
-• 10+ years of professional software or platform engineering experience.
-• Deepexpertisein Python, including building production services and shared libraries used by others.
-• Hands-on experience with modern AI systems, including LLM integration, RAG, embeddings, and applied generative AI patterns.
-• Strong background in machine learning engineering, including model deployment, monitoring, evaluation, and lifecycle management.
-• Expert-level understanding ofFastAPI, Flask, or similar frameworks, and REST/gRPCservice design.
-• Strongproficiencywith cloud-native development on AWS, GCP, or Azure.
-• Minimum 5 years of containerization and orchestration experience (Docker, Kubernetes).
-• Production experience with CI/CD pipelines, version control, and modern DevOps practices.
-• Demonstrated ability to own large, ambiguous problems and deliver high-value, high-quality solutions.
-
-Preferred Qualifications
-• Experience shaping engineering culture or influencing architectural direction across teams.
-• Experience with generative AI tooling (e.g.,LangChain,LlamaIndex,PydanticAI, or similar).
-• Strong understanding of deep learning frameworks (PyTorch, TensorFlow).
-• Experience with distributed systems (Akka, Flink, or similar).
-• Prior work building platforms rather than one-off applications.
-• A track recordof pragmatic decision-making, balancing innovation with maintainability and long-term value.
-
-Additional Information
-
-This position follows a hybrid work style and must be performed at one of our designated IT hub locations: Louisville, KY; Tampa, FL; Dallas, TX; Boston, MA; New York City; or Washington, D.C.
-
-To ensure Home or Hybrid Home/Office employees' ability to work effectively, the self-provided internet service of Home or Hybrid Home/Office employees must meet the following criteria:
-
-At minimum, a download speed of 25 Mbps and an upload speed of 10 Mbps is required; wireless, wired cable or DSL connection is suggested.
-Satellite, cellular and microwave connection can be used only if approved by leadership.
-Employees who live and work from Home in the state of California, Illinois, Montana, or South Dakota will be provided a bi-weekly payment for their internet expense.
-Humana will provide Home or Hybrid Home/Office employees with telephone equipment appropriate to meet the business requirements for their position/job.
-Work from a dedicated space lacking ongoing interruptions to protect member PHI / HIPAA information.
-
-Scheduled Weekly Hours
-
-40
-
-Pay Range
-The compensation range below reflects a good faith estimate of starting base pay for full time (40 hours per week) employment at the time of posting. The pay range may be higher or lower based on geographic location and individual pay will vary based on demonstrated job related skills, knowledge, experience, education, certifications, etc.
-
-$172,200 - $236,900 per year
-
-This job is eligible for a bonus incentive plan. This incentive opportunity is based upon company and/or individual performance.
-
-Description of Benefits
-Humana, Inc. and its affiliated subsidiaries (collectively, ""Humana"") offers competitive benefits that support whole-person well-being. Associate benefits are designed to encourage personal wellness and smart healthcare decisions for you and your family while also knowing your life extends outside of work. Among our benefits, Humana provides medical, dental and vision benefits, 401(k) retirement savings plan, time off (including paid time off, company and personal holidays, volunteer time off, paid parental and caregiver leave), short-term and long-term disability, life insurance and many other opportunities.
-
-About Us
-Humana Inc. (NYSE: HUM) is committed to putting health first - for our teammates, our customers and our company. Through our Humana insurance services and CenterWell healthcare services, we make it easier for the millions of people we serve to achieve their best health - delivering the care and service they need, when they need it. These efforts are leading to a better quality of life for people with Medicare, Medicaid, families, individuals, military service personnel, and communities at large.
-
-Equal Opportunity Employer
-
-It is the policy of Humana not to discriminate against any employee or applicant for employment because of race, color, religion, sex, sexual orientation, gender identity, national origin, age, marital status, genetic information, disability or protected veteran status. It is also the policy of Humana to take affirmative action, in compliance with Section 503 of the Rehabilitation Act and VEVRAA, to employ and to advance in employment individuals with disability or protected veteran status, and to base all employment decisions only on valid job requirements. This policy shall apply to all employment actions, including but not limited to recruitment, hiring, upgrading, promotion, transfer, demotion, layoff, recall, termination, rates of pay or other forms of compensation and selection for training, including apprenticeship, at all levels of employment.",20 days ago
-Principle AI Engineer,CRM Unknown Client,"Pinecrest, FL",[],100K–200K a year,https://jobs.appcast.io/insight-global/principle-ai-engineer/54507136238?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"A client of Insight Global is building a next-generation enterprise operating platform for asset managers and financial organizations managing complex, multi-entity financial structures. At the core is an institution-grade general ledger and reporting system, with AI embedded throughout the product.
-This role is for a senior, hands-on AI engineer who wants to architect, build, and ship AI systems that power real enterprise workflows — not demos or side features. You will be responsible for making AI a first-class part of the product and internal tooling from day one. If you think you'd be a good fit for this role, apply today!
-
-We are a company committed to creating diverse and inclusive environments where people can bring their full, authentic selves to work every day. We are an equal opportunity/affirmative action employer that believes everyone matters. Qualified candidates will receive consideration for employment regardless of their race, color, ethnicity, religion, sex (including pregnancy), sexual orientation, gender identity and expression, marital status, national origin, ancestry, genetic factors, age, disability, protected veteran status, military or uniformed service member status, or any other status or characteristic protected by applicable laws, regulations, and ordinances. If you need assistance and/or a reasonable accommodation due to a disability during the application or recruiting process, please send a request to HR@insightglobal. com. To learn more about how we collect, keep, and process your private information, please review Insight Global's Workforce Privacy Policy: https://insightglobal.com/workforce-privacy-policy/.
-
-• Experience in fintech, accounting, ERP, or enterprise SaaS
-• Experience working with sensitive, regulated, or high-integrity data
-• Prior experience as a founding engineer or early technical leader
-• Experience designing AI copilots or decision-support systems
-• Senior-level experience as an AI/ML or applied AI engineer
-• Strong hands-on experience with modern AI stacks:
-o LLMs, embeddings, vector databases
-o Retrieval-augmented generation (RAG), workflow orchestration, and AI-assisted automation
-• Proven track record shipping AI features in production
-• Strong software engineering fundamentals (APIs, distributed systems, data pipelines)
-• Ability to think in terms of systems, workflows, and user outcomes
-• Comfortable operating in ambiguity and building from first principles
-• Excellent communication skills with both technical and non-technical stakeholders",
-Staff AI Engineer,GoodLeap,"Irvine, CA",['Python'],173K–200K a year,"https://www.glassdoor.com/job-listing/staff-ai-engineer-goodleap-JV_IC1146798_KO0,17_KE18,26.htm?jl=1010037376748&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic","About GoodLeap:
-
-GoodLeap is a technology company delivering best-in-class financing and software products for sustainable solutions, from solar panels and batteries to energy-efficient HVAC, heat pumps, roofing, windows, and more. Over 1 million homeowners have benefited from our simple, fast, and frictionless technology that makes the adoption of these products more affordable, accessible, and easier to understand. Thousands of professionals deploying home efficiency and solar solutions rely on GoodLeap’s proprietary, AI-powered applications and developer tools to drive more transparent customer communication, deeper business intelligence, and streamlined payment and operations. Our platform has led to more than $30 billion in financing for sustainable solutions since 2018.
-
-GoodLeap is also proud to support our award-winning nonprofit, GivePower, which is building and deploying life-saving water and clean electricity systems, changing the lives of more than 1.6 million people across Africa, Asia, and South America.
-
-Position Summary
-
-The Staff Software Engineer will be responsible for building, maintaining, monitoring, and scaling AI products and components in our portfolio. Applying engineering best practices to help ensure a culture of software quality and operational excellence throughout the organization. This role will work directly with Product Managers and other stakeholders to help define the product roadmap and provide input towards the overall technical strategy.
-
-Essential Job Duties and Responsibilities
-• Collaborate with product, architecture, and design leads to deliver highly-available, fault-tolerant products and services.
-• Work on significant and unique technical challenges, evaluate and recommend solutions, and guide decision making by considering technical tradeoffs.
-• Grasp both the technical and business perspective so you can help drive innovation
-• Work autonomously and be self-disciplined, requiring no supervision or guidance
-• Mentor and coach the team members to grow both their technical skills and soft skills.
-
-Required Skills, Knowledge and Abilities
-• Bachelor's degree
-• 7+ years experience in backend software, ML, or AI engineering
-• Highly proficient in ML and AI engineering tools, python/FastAPI, A2A protocol, agent design and evaluation, prompt and context engineering
-• Adept with agile software development lifecycle and DevOps principles
-• Passion for software development, emerging technologies and culture of innovation
-• Excellent communication and interpersonal skills
-
-Preferred Qualifications
-• Experience with AWS cloud infrastructure, Terraform
-• Full-stack experience building UIs (React/Flutter)
-• Statistical & analysis skills, hypothesis testing, a/b testing, translating technical findings for business stakeholders
-
-In addition to the above salary, this role may be eligible for a bonus and equity.
-
-Additional Information Regarding Job Duties and Job Descriptions:
-
-Job duties include additional responsibilities as assigned by one's supervisor or other managers related to the position/department. This job description is meant to describe the general nature and level of work being performed; it is not intended to be construed as an exhaustive list of all responsibilities, duties and other skills required for the position. The Company reserves the right at any time with or without notice to alter or change job responsibilities, reassign or transfer job position or assign additional job responsibilities, subject to applicable law. The Company shall provide reasonable accommodations of known disabilities to enable a qualified applicant or employee to apply for employment, perform the essential functions of the job, or enjoy the benefits and privileges of employment as required by the law.
-
-If you are an extraordinary professional who thrives in a collaborative work culture and values a rewarding career, then we want to work with you! Apply today!
-
-We are committed to protecting your privacy. To learn more about how we collect, use, and safeguard your personal information during the application process, please review our Employment Privacy Policy and Recruiting Policy on AI.
-
-We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",13 days ago
-AI Systems Engineer - Computation,General Motors,"Warren, MI",[],,https://www.tealhq.com/job/ai-systems-engineer-computation_7ea1a9df61bdc5f2ab2a505d817472195209d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"About the position
-
-At General Motors, our product teams are redefining mobility. Through a human-centered design process, we create vehicles and experiences that are designed not just to be seen, but to be felt. We’re turning today’s impossible into tomorrow’s standard —from breakthrough hardware and battery systems to intuitive design, intelligent software, and next-generation safety and entertainment features. Every day, our products move millions of people as we aim to make driving safer, smarter, and more connected, shaping the future of transportation on a global scale. The Role We are seeking a Senior Engineer, AI Systems Engineering - Computation to join our Manufacturing Technology Development team within the General Motors Research and Development organization. In this role, you will innovate with robotics computation platforms, from digital twin simulations to edge-GPU architectures to hybrid cloud-edge orchestration. You will research new scheduling, resource allocation, and parallelization methods for training large AI workloads. NVIDIA-based simulations will be fundamental to how you scale training pipelines and with Robotics Intelligence.
-
-Responsibilities
-• Design and implement advanced robotics computation platforms including edge-GPU and hybrid cloud-edge systems.
-• Research and develop novel scheduling and resource allocation strategies for AI-intensive workloads.
-• Collaborate with AI & Simulation teams to scale training pipelines efficiently.
-• Enable real-time execution of novel algorithms in collaboration with Robotics Intelligence.
-• Ensure robustness, scalability, and efficiency of deployed computation systems.
-• Contribute to infrastructure innovation for AI systems integration.
-
-Requirements
-• 5+ years of experience in robotics computation, AI infrastructure, simulation, or embedded systems.
-• Strong background in GPU architectures, parallel computing, and cloud-edge orchestration.
-• Experience with real-time systems and AI deployment in dynamic environments.
-• Proven ability to collaborate across multidisciplinary teams.
-• Bachelor’s degree in Computer Science, Electrical Engineering, Robotics, or related field.
-
-Nice-to-haves
-• Master’s degree or PhD in AI, Robotics, or related field.
-• Experience with edge computing and embedded AI systems.
-• Track record of innovation including patents or publications.
-• Experience scaling AI systems from prototype to production.
-• Knowledge of cybersecurity and safety standards.
-
-Benefits
-• From day one, we're looking out for your well-being–at work and at home–so you can focus on realizing your ambitions.
-• Learn how GM supports a rewarding career that rewards you personally by visiting Total Rewards resources.",19 days ago
-Backend Engineer,Peppr AI,"Cupertino, CA (+1 other)",['SQL'],"100,000–149,998 a year",https://www.ycombinator.com/companies/peppr-ai/jobs/G5EZKYI-backend-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"What You'll Do As a founding backend engineer at Peppr AI, you'll architect and build the robust infrastructure that powers our agentic AI platform. You'll design PostgreSQL-based systems, implement secure authentication layers, manage cloud deployment pipelines, and help build the foundational systems that let AI agents interface securely with enterprise data.
-
-Key responsibilities include:
-• Design and maintain reliable PostgreSQL schemas, indexes, migrations, and backups
-• Build secure auth layers: authentication, fine-grained authorization, and RBAC systems
-• Containerize and deploy services on Kubernetes (or similar), integrating with CI/CD tooling
-• Monitor production performance, latency, reliability, and security across all systems
-• Collaborate on frontend integration and infrastructure improvements
-• Bonus: Help architect and build AI agent pipelines and orchestration systems
-
-What We're Looking For We're seeking a builder who can create scalable, secure backend systems that form the foundation for AI-powered enterprise tools. You should have:
-
-Required:
-• 3+ years in backend development with strong PostgreSQL experience
-• Solid grounding in cloud platforms: AWS/GCP/Azure, Docker, and Kubernetes
-• Strong security awareness: authentication, authorization, and encryption best practices
-• Familiarity with API frameworks (FastAPI, Flask, Django)
-• Excellent collaboration and code review habits with a strong team mindset
-
-Nice-to-Have:
-• Hands-on experience with AI-centric pipelines, vector stores, and agent orchestration (RAG, LangChain, etc.)
-• Experience with cloud infrastructure tools: Terraform, Helm, GitOps
-• Background in production-grade security architectures (RBAC, IAM policies)
-• A product mindset and experience shipping end-to-end features
-• Comfort with ambiguity and rapid iteration in a startup environment
-
-This role offers the opportunity to shape both our technical architecture and product direction while working on cutting-edge AI infrastructure challenges.",
-AI Engineer II,VirtualVocations,"Southport, IN","['Python', 'SQL']",,https://www.talent.com/view?id=a861a372d309&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"A company is looking for an AI Engineer II (Remote).
-
-Key Responsibilities
-
-Lead the design, development, and ownership of AI-powered internal platforms and systems
-
-Own end-to-end delivery of complex projects, from problem discovery to production rollout
-
-Embed AI capabilities into customer-facing products and internal tools to enhance value
-
-Required Qualifications
-
-3-5 years of professional experience in software engineering, AI engineering, or related roles
-
-Hands-on experience designing and shipping AI-powered systems into production
-
-Strong proficiency in Python, SQL, and frontend frameworks like React
-
-Proven experience with production-grade full-stack systems
-
-Ability to operate effectively in ambiguous problem spaces with minimal direction",14 days ago
-AI Engineer with Agentic AI Experience,"Echo IT Solutions, Inc.","Santa Clara, CA",['Python'],130K–180K a year,https://www.theladders.com/job/ai-engineer-with-agentic-ai-experience-echo-it-solutions-inc-santa-clara-ca_82655069?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Project Duration: 6 months+ Extendable
-
-Detailed JD:
-
-Should have total 8+ yrs of IT experience.
-• 5+ years of exp in ML, Gen AI, Agentic AI, Agent Space
-• Strong hands on exp on Python/Java
-• Hands on experience working on Google Agentic AI
-• Experience in building multiple agents and deploying to Production environment
-• Good experience in building RAG pipelines with multiple chunking strategies
-• Strong hands-on experience on Vertex ai, ADK, and AI applications (previously known as agent builder), Agent space and experience deploying to production
-• Data handling and analysis
-• bility to build applications and handle front end, connect to LLMs through front end
-• PI knowledge- must know how to build and connect to apis - Key Requirements
-• Fast Paced environment, adapt to technologies as quickly as possible.
-
-Required Skills and Experience:
-• Strong programming skills:
-Proficiency in Python is essential, and experience with Java or other relevant languages is often preferred.
-• Experience with LLMs and Agentic AI Frameworks:
-Expertise in LLMs, RAG, LangChain, LangGraph, or similar frameworks.
-• Knowledge of Vector Databases:
-Familiarity with vector databases like Pinecone, FAISS, or Vertex AI Search.
-• Cloud Computing:
-Experience with cloud platforms (AWS, Azure, GCP) and their AI/ML services.
-• Data Handling and Analysis:
-Strong skills in data manipulation, preprocessing, and analysis.
-• Prompt Engineering and Tool Orchestration:
-Expertise in crafting effective prompts, orchestrating tools, and enabling multi-step reasoning.
-• Experience with Agentic AI platforms:
-Experience with platforms like Google Agent Space, Agent builder, or similar technologies.
-• Problem-solving and Strategic Thinking:
-bility to identify and solve complex problems, translate business requirements into AI solutions, and contribute to strategic decision-making.",
-Founding AI Engineer - VC Backed Startups (Senior/Staff),SignalFire,"New York, NY","['Python', 'TensorFlow', 'MLflow', 'PyTorch', 'SQL']",170K–250K a year,https://jooble.org/jdp/5360333999019068197?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Join SignalFire’s Talent Network for Founding AI Engineer Roles at VC-Backed Startups
-
-At SignalFire , we partner with top early-stage startups that are shaping the future of technology. Our portfolio spans 200+ innovative companies across AI, cybersecurity, healthtech, fintech, developer tools, and enterprise SaaS.
-
-We’re looking to connect with exceptional Founding AI Engineers who are excited about joining high-growth startups as core technical leaders. By joining SignalFire’s Talent Network, your profile will be shared with our portfolio companies, giving you visibility into exclusive early-stage opportunities that may not be publicly listed.
-
-💡 This is not an application for a specific job. Instead, this is a way to get on the radar of VC-backed startups that are actively hiring founding AI/ML talent. If a company is interested in your background, they may reach out directly.
-Who Should Join?
-
-We’re looking for AI engineers who are:
-
-✔ Passionate about building AI/ML models from the ground up and deploying them in production
-✔ Excited about joining early-stage startups and working directly with founders
-✔ Interested in shaping AI strategy and leading the development of AI-powered products
-Typical Roles & Responsibilities
-• Designing, developing, and deploying machine learning (ML) and deep learning models
-• Building scalable data pipelines for preprocessing, feature engineering, and model training
-• Optimizing and deploying AI models for real-time and batch processing
-• Working closely with founders to align AI strategies with product and business goals
-• Researching and integrating state-of-the-art AI methodologies
-• Developing and optimizing RAG pipelines, agent architectures, and LLM-powered systems
-
-Common Qualifications
-
-While each startup has its own hiring criteria, many founding AI roles in our network look for:
-• 3+ years of experience in machine learning, deep learning, or applied AI
-• Strong Python skills with frameworks like TensorFlow, PyTorch, or JAX
-• Experience with big data tools (Apache Spark, Kafka, Hadoop) and MLOps platforms
-• Familiarity with cloud environments (AWS, GCP, Azure) and containerization tools (Docker, Kubernetes)
-• Startup experience or an interest in early-stage environments is a plus
-
-💡 Technologies You Might Work With: Python, TensorFlow, PyTorch, JAX, scikit-learn, Kubernetes, Docker, MLflow, TFX, Kubeflow, FastAPI, Flask, SQL, NoSQL, Apache Spark, Kafka, Hadoop, Flink, Airflow, AWS (SageMaker, Lambda, S3), GCP (Vertex AI, BigQuery), Azure (ML Studio, Synapse).
-What Happens Next?
-• Submit your application to join SignalFire’s Talent Ecosystem.
-• We review applications on an ongoing basis to identify strong candidates.
-• If there’s a match, a SignalFire talent partner or a leader from one of our startups may reach out directly.
-• No match yet? We’ll keep your profile on file for future AI/ML roles in our portfolio.
-
-Compensation
-
-$170K – $250K • Offers Equity",
-AI Engineer,Labor Finders,"Hoffman Estates, IL",[],,https://us.experteer.com/career/view-jobs/ai-engineer-hoffman-estates-il-usa-56382994?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"JOB SCOPE:
-The Agent Developer will be responsible for designing and deploying automation solutions that enhance efficiency, accuracy, and scalability across our operations. This includes building agents through intuitive development platforms, identifying and addressing opportunities to streamline workflows, and solving complex problems with end-to-end automation.
-
-JOB SUMMARY:
+MS degree in Computer Science or a related field
+7+ years of experience with programming languages (Python, SQL) for data manipulation and insight generation
+Experience with cloud-based platforms such as Databricks and Azure AI Services",2026-03-02,https://www.talent.com/view?id=560397407684002608&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+"Software Engineer, AI Engineering",ProRata.ai,"Bellevue, WA","Python, TensorFlow, PyTorch, SQL, AWS",5+ years,"You will be part of a core engineering team responsible for designing and building large-scale backend services, high-performance data processing pipelines, and robust storage systems. You bring deep expertise in Python, distributed systems, relational/NoSQL databases, and backend service architectures. You are experienced in building highly available services, optimizing data access patterns, and designing systems that balance performance, reliability, and cost. You can clearly articulate architectural trade-offs, evaluate multiple design approaches, and deliver clean, scalable solutions.
+• Design, implement, and maintain scalable, robust, and high-performance backend services using Python.
+• Architect data-intensive systems that ingest, transform, and serve large structured and unstructured datasets in (near) real time.
+• Develop APIs, microservices, workflow pipelines, and internal tools that support mission-critical platform components.
+• Own the design and optimization of SQL and NoSQL data schemas, data access patterns, indexing strategies, and performance tuning.
+• Recommend and implement improvements to service reliability, efficiency, observability, and cost optimization.
+• Design and integrate agentic workflows and AI-driven automation into backend systems, enabling autonomous task orchestration and intelligent system behavior.
+• Collaborate with product, data, and revenue teams to build new customer-facing features and internal data capabilities.",2026-02-05,https://jobs.ashbyhq.com/prorata/f6240c59-a661-49f5-a5fc-bb3e1d8d1fb2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Engineer,Transformco,"Hoffman Estates, IL",Data Science,5+ years,"The Agent Developer will be responsible for designing and deploying automation solutions that enhance efficiency, accuracy, and scalability across our operations. This includes building agents through intuitive development platforms, identifying and addressing opportunities to streamline workflows, and solving complex problems with end-to-end automation.
 As an Agent Developer, you will play a key role in transforming how we automate and optimize business processes. Leveraging self-service agent-building tools including low-code/no-code platforms and natural language interfaces you will design, build, and deploy intelligent agents that solve end-to-end workflow challenges. This role is best suited for individuals who are self-starters, thrive in fast-paced environments, and bring a holistic, execution-focused mindset to making complex tasks simpler and more efficient.
-
-REPORTS TO:
-Chief of Staff To The Chairman",
-Full Stack & AI Engineering Intern,Gesture,"New York, NY","['Python', 'TensorFlow', 'PyTorch', 'SQL']",16–20 an hour,https://app.welcometothejungle.com/jobs/ubg38Lqh?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Fullstack AI Engineer Intern
-
-Location: ONSITE / IN-OFFICE NYC / HYBRID
-
-Internship Duration: 6 MONTHS
-
-Department: AI Operations and Engineering
-
-Type: Internship | Part-Time or Full-Time | Paid and Unpaid or Academic Credit
-
-Immediate Openings Only: Please note that this internship is for candidates who can interview and start right away. Gesture is NO LONGER accepting future-dated applications for Summer 2026. DO NOT APPLY UNLESS you are available to begin interviewing asap, and if selected, you can start immediately
-
-About Gesture
-
-Gesture is where technology meets humanity — a place where innovation, emotion, and impact collide. We're a fast-growing tech company using AI, machine learning, and intelligent logistics to power a first-of-its-kind platform that connects people and brands through real-world, tangible experiences. From our mobile app to our B2B Reach360 platform, Gesture blends data, emotion, and automation to build the future of human connection — at scale.
-
-Inside our NYC headquarters, you'll find an environment that moves with the pace and precision of Silicon Valley but with the heart of something far greater.
-
-We run on cutting-edge tools, creative experimentation, and raw ambition. Every project, every campaign, every moment you work on here matters — because it's seen, felt, and experienced by real people around the world. At Gesture, you'll work alongside some of the smartest, most driven operators, engineers, and creatives in the industry — people who think big, move fast, and care deeply about the work they do.
-
-This is a front-row seat to the future of connection. If you want to help build something that's changing how the world interacts, welcome to Gesture.
-
-Where We're Headed
-
-Gesture is investing aggressively in AI-driven intelligence to power the next generation of marketing and commerce using a gift-centric approach. Our roadmap focuses on:
-
-We're building intelligence that anticipates, adapts, and compounds—predicting intent, optimizing campaigns in real time, and delivering deeply personalized experiences driven by real-world behavior, all through systems that continuously learn and improve with every interaction.
-
-This is not surface-level automation. We're building intelligence directly into the core of how campaigns are planned, executed, and measured—at scale.
-
-At Gesture, you're not joining a static MarTech company. You're joining a team building the infrastructure for how brands will compete in a post-digital-fatigue world.
-
-About the Role
-
-Gesture is building the next evolution of emotionally intelligent consumer engagement. As an Engineering Intern, you will work alongside senior engineers and product leaders to develop AI-driven personalization systems, loyalty infrastructure, predictive user experiences, and advanced in-app capabilities that leverage behavioral and emotional intelligence.
-
-This role is hands-on. You will contribute production-level code to systems used by millions of consumers while learning how engineering, product, and data come together inside a fast-growing technology company.
-
-What You'll Do
-
-AI Engineering and Personalization Development
-• Support the design and implementation of data models, predictive pipelines, and recommendation logic for personalization across the Gesture ecosystem.
-• Contribute to algorithms that translate user behavior into engagement cycles, rewards, and individualized experience pathways.
-
-Loyalty and Engagement Infrastructure
-• Assist in building backend components that power user incentives, behavioral triggers, and reward systems.
-• Help develop logic that connects user signals (sending patterns, interaction frequency, referrals, etc.) to loyalty outcomes and campaign eligibility.
-
-Full Stack Feature Development
-• Collaborate with the mobile team (React Native) to integrate AI-driven recommendations, dynamic feeds, and adaptive notification patterns.
-• Develop backend services that support A/B testing, targeted campaigns, personalized prompts, and customer journey flows.
-
-Systems Integration and Data Flows
-• Work on API integrations between Firebase, Zoho CRM, Segment, Voucherify, and internal data systems.
-• Assist in ETL workflows, data ingestion, and ensuring data quality across the ecosystem.
-
-Scalability, Performance, and Quality
-• Participate in performance optimization, load testing, and architecture enhancements.
-• Learn best practices for building systems designed to scale to millions of users.
-
-Cross-Functional Collaboration
-• Work with product, data science, marketing, and design teams to convert behavioral insights into consumer-facing features.
-
-Technical Stack Exposure
-Frontend
-React, React Native, TypeScript and FERN stack
-
-Backend
-Node.js, Python (FastAPI, Express)
-
-Data & Storage
-Firestore, PostgreSQL, BigQuery
-
-Cloud & Infrastructure
-Google Cloud Platform (Firebase, Cloud Functions, Pub/Sub, Cloud Run)
-AWS (select services)
-Docker, GitHub Actions, CI/CD pipelines
-
-AI / Machine Learning
-TensorFlow, PyTorch, scikit-learn
-OpenAI and LangChain frameworks for LLM-driven personalization
-
-CRM / Marketing Platforms
-Twilio Segment, Zoho CRM, Voucherify, OneSignal
-
-Preferred Core Skills and Competencies and Technical Skills
-AI / Machine Learning
-• Fundamental understanding of predictive modeling and recommender systems
-• Familiarity with prompt engineering or LLM APIs
-• Interest in behavioral scoring and personalization systems
-
-Full Stack Engineering
-• Experience with React or React Native
-• Proficiency in backend development with Node.js or Python
-• Exposure to Firebase or GCP services is a strong plus
-
-Data Architecture
-• Understanding of API integrations, ETL, and third-party data flows
-
-DevOps & Deployment
-• Some experience with Docker, testing frameworks, and automated pipelines
-• Interest in serverless infrastructure and continuous deployment
-
-Security and Compliance
-• Awareness of data handling best practices, including privacy and regulatory considerations
-
-Behavioral Traits
-• Customer-obsessed and motivated by improving user experience
-• Strong ownership mentality with the ability to move ideas from concept to production
-• Analytical and creative problem-solving ability
-• Rapid learner with curiosity about new AI tools, frameworks, and SDKs
-• Emotionally intelligent, understanding the human impact of technology
-• Clear communicator who collaborates effectively across teams
-
-Preferred Background
-• Pursuing a degree in computer science, engineering, data science, or equivalent technical experience
-• Prior work or project-based experience in full stack development, AI engineering, or mobile app development
-• Exposure to personalization engines, loyalty systems, or recommendation algorithms is a plus
-• Startup or fast-paced engineering environment experience is beneficial
-
-What You'll Gain at Gesture
-Meaningful, Shippable Work
-Every intern contributes to features that go live in the product. No shadow projects.
-
-Professional Development and Mentorship
-• Direct mentorship from senior engineers
-• Biweekly sessions with executives and division leads
-• Structured growth guidance and portfolio development
-
-Leadership and Strategy Exposure
-• Invitations to the Founders' Roundtable where strategy, scaling, and fundraising are discussed
-• Opportunities to observe how product and technical decisions are made at leadership level
-
-AI Innovation Environment
-• Access to Gesture's internal AI Playground for prototyping and experimentation
-• Guided learning on how AI integrates with product, logistics, and consumer experience
-
-Leadership Lunch Series
-• Weekly conversations with leaders across engineering, product, and operations
-
-Application Process - Interested candidates should submit the following
-
-A resume outlining relevant experience.
-
-A brief cover letter highlighting your key skills, achievements, and what excites you about this opportunity.
-
-Any project work, portfolio samples, or coursework that demonstrate your passion and abilities.
-
-Download The Gesture App
-
-We strongly encourage all applicants to download the Gesture app and explore our platform firsthand (https://sendagesture.app.link/breezy2025). You can also visit gesture.vip to learn more about our mission, technology, and culture.
-
-Compensation & Culture
-
-Gesture is committed to maintaining fair, transparent, and performance-driven compensation practices. Depending on the role, total compensation may include commissions, bonuses, or other performance-based incentives. Final compensation packages are determined by factors such as years of experience, skill set, certifications, and location. Additional components may include equity, annual performance rewards, and other incentive programs tied to company and individual results.
-
-At Gesture, we operate with a KPI-driven, pacesetting culture — one that rewards sharp, motivated, high-performing individuals who take initiative and execute with excellence.
-
-The ideal candidate will thrive in a startup environment, embodying curiosity, grit, and a builder's mindset. This is a ground-floor opportunity to grow alongside one of the most exciting and innovative companies redefining connection through technology.
-
-Apply today to join Gesture and be part of the team that's redefining how the world connects.
-
-Join the Movement If you're ready to lead by doing, grow fast, and make an impact that matters — we want to hear from you.",Biweekly sessions with executives and division leads
-"AI Platform Engineer Minneapolis-St. Paul-Bloomington, Minnesota",Great Clips Inc.,"Bloomington, MN","['Python', 'SQL']",115K–135K a year,https://staffetesemarumkinsen.com/gallery/E0yCu5dM?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,"Salary Range: $115,000 To $135,000 Annually
-
-As part of the talented and driven technology team, the AI Platform Engineer will design and implement cloud-based AI solutions that power Great Clips' products and operations. Partnering closely across engineering, data, and product, you'll build robust AI services, optimize pipelines, and accelerate the adoption of responsible AI to achieve business outcomes. You'll keep up with the latest AI and platform trends to promote continuous improvement, scaling solutions from concept to production. The AI Engineer is a hands-on builder who understands business and technology and advocates for pragmatic, secure AI solutions aligned to our mission, vision, and goals.
-Your Mission
-
-On your journey, you will face challenges such as:
-• Designing and delivering cloud AI solutions-building cloud based APIs, microservices, and event-driven components that integrate models with Great Clips platforms, data, documents and products.
-• Evaluate AI platforms-Evaluate and recommend AI platform providers and options.
-• Implementing LLM Ops-automating training, evaluation, deployment, and monitoring; establishing repeatable CI/CD for models and prompts; enabling safe rollback and A/B testing.
-• Operationalizing retrieval-augmented generation (RAG) and other AI patterns-curating knowledge sources, indexing with vector search, and tuning prompts/evaluations to improve accuracy.
-• Building reliable data pipelines-ingesting, transforming, and serving features with observability, lineage, and governance, in partnership with data engineering.
-• Embedding responsible AI-privacy-by-design, model risk assessment, bias testing, PII handling, guardrails, and secure key/secret management; collaborating with security and governance.
-• Scaling for production-capacity planning, performance optimization, caching, failover, and cost management; instrumenting telemetry to track business impact.
-• Partnering across teams-working with product managers, architects, and salon-facing stakeholders to translate needs into solutions and roadmaps; documenting designs and runbooks.
-• Advocating adoption-creating starter kits, templates, and reference implementations that help teams ship AI features faster while meeting standards.
-Your Expertise
-
-To land this job you will need:
-• Bachelor's Degree in Computer Science, Engineering, Data Science, or related field.
-• 7-10+ years of progressive experience building production software, with 3-5+ years focused on ML/AI engineering (or equivalent).
-• Strong programming skills in Python (preferred) and one or more of: C#, Java, or JavaScript; expertise with REST APIs.
-• Cloud AI on Azure: Azure Machine Learning, Azure OpenAI Service, Azure AI Search (vector), Cognitive Services, Azure Functions, Event Hub/Service Bus, Key Vault.
-• Data & storage: SQL (e.g., SQL Server), NoSQL, data lakes, parquet/Delta, feature stores; vector databases/search systems; performance tuning.
-• MLOps/LLMOps: Azure ML pipelines, model/package registries, version management, offline/online evaluation, drift and quality monitoring.
-• DevOps: Git, Azure DevOps, CI/CD, infrastructure as code (Bicep/Terraform).
-• Security & governance: threat modeling for AI systems, secret rotation, RBAC, network isolation, compliance; familiarity with secure data integration and web services.
-• Bonus: Experience with Power Platform (Power Automate, Copilot Studio/agents), D365, SharePoint, Databricks/Synapse/Fabric; Azure AI Engineer or Solutions Architect certifications.
-• Well-developed communication skills to interact effectively with business partners and vendors; leadership traits including creativity, problem solving, influence, and negotiation.
-Your Work Environment
-
-This is a hybrid work position requiring a combination of in-office workdays and the option to work from home on the remaining days. Working remotely will require reliable, secure internet.
-Living the Values
-
-We Are Kind
-• Treat others the way you would like to be treated. Be humble, act honorably, and express gratitude. Respect and value everyone's role in our company's success.
-
-We Exceed Expectations
-• Innovate; be curious about what's possible. Be adaptable and eager to respond to challenges. Collaborate and work together to achieve our goals. Strive for greatness and inspire others by your example. Be proactive. Seek continuous improvement.
-
-We Focus on Execution
-• Make decisions with the belief it can be executed in 6,000 salons. Focus on impact of key brand measures. Prioritize on ability to execute quickly.
-
-We Keep it Simple
-• Set clear expectations. Make things easy to understand and execute. Stay focused on what's most important.
-
-We Listen and Earn Trust
-• Be respectfully honest; react thoughtfully. Respond quickly - 24 hours or less, and remember that personal contact is always best. Be transparent through open communication and candid conversation. Be willing to admit mistakes and fix them. Listen generously: Seek to understand other's perspectives. Act with integrity. Always. Even when no one will know.
-
-We Make it Fun
-• Smile! Find opportunities to laugh. Celebrate accomplishments and recognize the contributions of others. Approach people and situations with a positive attitude. Build a sense of community where everyone enjoys coming to work every day.
-What We Offer
-
-We offer a competitive salary, health benefits, wellness programs, a company-matching 401K and tuition assistance but some perks that set us apart are:
-
-A focus on your development . We want to know what your dreams and aspirations are and hope to find ways of Great Clips helping you along in your journey. Your personalized development plan will create a path for your growth and promotion potential.
-
-A GREAT culture . One the most frequent compliments you will hear about Great Clips from employees, franchisees and business partners alike is that Great Clips has a GREAT culture. Our belief is that we are strongest together and therefore find it important to have an inclusive, diverse work culture. Though we embrace our differences, we all share in our 6 core values; we are kind, we listen and earn trust, we keep it simple, we focus on execution, we exceed expectations, and WE MAKE IT FUN.
-
-A spirit of ideas and innovation . Here at Great Clips, we have a competitive lead within our industry. Though we hold a strong position, we never stop pushing ourselves forward and continue to look for new ways of delivering a powerful and enduring brand.
-About Great Clips
-
-With more than 4,400 franchised salons throughout the United States and Canada, Great Clips is the world's largest haircutting salon brand. Our salon owners and corporate staff are dedicated to our salon communities with a focus on philanthropic and volunteer activities. Great Clips, Inc. employees are passionate about what we do and our technology team geeks out in finding ways to use technology to make what we do even better.
-
-Great Clips Inc. is an Equal Opportunity Employer that values the strength diversity brings to the workplace. Great Clips Inc. participates in the US E-Verify program. With all new hires, we provide the Social Security Administration and, if applicable, the US Department of Homeland Security with information from each new employee's Form I-9 to confirm work authorization. This role is not eligible for immigration sponsorship.
-
-Job Ref #: 1561",21 days ago
+Chief of Staff To The Chairman
+Responsibilities/Skills/Experience Requirements
+• Designs, develops, and implements automation solutions using low-code/no-code platforms to address complex business challenges and improve operational efficiency
+• Translates strategic business needs into scalable agent-driven automation by orchestrating APIs, triggers, large language model (LLM) functions, and data workflows
+• Rapidly prototypes and refines automation designs by leveraging natural language interfaces and visual workflow modeling tools
+• Assumes full accountability for automation initiatives, managing solutions end-to-end from concept through deployment to ensure measurable business outcomes",2026-03-06,"https://www.ziprecruiter.com/c/Transformco/Job/AI-Engineer/-in-Hoffman-Estates,IL?jid=28fba048ea34f162&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+Senior AI Engineer,Landing Point,"New York, NY","Python, SQL, AWS",3-5 years,"A global institutional investment firm with over 500 professionals worldwide is seeking a Senior AI Engineer to join their AI team. The team plays a crucial role in leveraging data to enhance decision-making processes and drive innovation in the financial sector.
+• Design and develop a world-class financial data retrieval system
+• Collaborate with frontend engineers to optimize data integration into production applications
+• Work with ML researchers to prototype, develop, and deploy new ML products
+• Participate in the full software development lifecycle from requirements gathering through deployment and support
+• Mentor junior engineers and contribute to technical architecture decisions
+• Participate in on-call rotations to support critical AI infrastructure
+• 5+ years of professional software development experience with at least 3 years in backend AI solutions",2026-03-06,https://landingpoint.com/job/24309-senior-ai-engineer/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Generative AI Engineer,Vforce Infotech,"Edison, NJ","Python, TensorFlow, PyTorch, SQL, Machine Learning, Data Analysis, NLP, AWS, Spark",2-4 years,"We are seeking a dynamic and innovative Generative AI Engineer to lead the development and deployment of cutting-edge artificial intelligence solutions. In this role, you will harness the power of machine learning frameworks, natural language processing, and big data technologies to create sophisticated generative models that drive transformative insights and applications. Your expertise will help shape the future of AI-driven products, ensuring they are scalable, efficient, and impactful across diverse domains. Join us to be at the forefront of AI innovation, leveraging your skills to solve complex problems and deliver exceptional user experiences.
+• Design, develop, and optimize generative AI models using frameworks such as TensorFlow and other machine learning tools
+• Implement unsupervised learning techniques to enhance model accuracy and adaptability for natural language processing tasks
+• Collaborate with cross-functional teams to integrate AI solutions into existing systems utilizing Java, Python, and SQL
+• Conduct data mining and ETL processes to prepare large datasets from various sources including Hadoop, Spark, and linked data repositories
+• Lead model training sessions, fine-tuning algorithms for improved performance and deployment readiness
+• Develop scalable data pipelines using Talend, Bash scripts, and cloud services like AWS for efficient data processing
+• Design database schemas and architecture to support AI models and analytics initiatives",2026-02-23,"https://www.glassdoor.com/job-listing/generative-ai-engineer-vforce-infotech-JV_IC1126748_KO0,22_KE23,38.htm?jl=1010042295605&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+Senior AI Applications Engineer - Finance,NVIDIA,California,"Python, AWS, Data Science",8+ years,"NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. NVIDIA's Finance AI & Data Science team is seeking a Senior AI Applications Engineer to build finance-friendly AI interfaces and scale generated prototypes into functioning, secure applications. You will work alongside data scientists, data engineers, and other business partners to create a world where non-technical finance employees can harness their domain expertise – and your software interface – to create, deploy, and manage AI agents specific to their daily work.
+• Own end-to-end delivery of key AI-powered finance applications, from concept and architecture through implementation, rollout, and ongoing improvements.
+• Design and build intuitive UIs and abstraction layers that wrap existing business and developer tools, enabling non-technical employees to interact safely with AI agents and services.
+• Integrate and secure AI tools, microservices, and MCPs ensuring robust authentication, authorization, and data governance.
+• Translate prototypes and desktop applications created by finance citizen-developers (via low-code tools and AI code generation) into secure, scalable, maintainable software with proper testing, observability, and documentation.
+• Identify patterns in diverse finance workflows that may indicate missing capabilities in our technical stack.
+• Evaluate internal and third-party capabilities to fill these gaps, keeping NVIDIA finance on the cutting edge.
+• Work closely with finance citizen-developers to understand their business requirements and processes, making sure solutions are intuitive and genuinely move the needle.",2026-02-20,https://www.tealhq.com/job/senior-ai-applications-engineer-finance_7ea1aa30acc18fe2a5de1bf435650df272ae0?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Engineer,NOVA,"Dayton, OH","Machine Learning, AWS, Data Science",2-4 years,"Type: Full-time Exempt, Salaried
+The AI Engineer will support the International Trade Administration (ITA) AI Center of Excellence (AI-CoE) by delivering end-to-end artificial intelligence solutions across the full system lifecycle. This role focuses on model development, data handling, deployment, optimization, and integration of AI capabilities within secure, cloud-based federal IT environments.
+• This position is contingent upon contract award.*
+• Design, develop, test, and deploy AI and machine learning models.
+• Manage data ingestion, preprocessing, validation, and feature engineering.
+• Build, deploy, and maintain AI infrastructure and pipelines.
+• Optimize model performance, scalability, and reliability.
+• Automate workflows and integrate AI solutions with enterprise systems.",2026-02-07,https://careers.nsbe.org/job/ai-engineer/82371011/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Engineer,Atexo,"Geneva, IL",Python,2-4 years,"Sonar helps prevent code quality and code security issues from reaching production, amplifies developers' productivity in concert with AI assistants, and improves the developer experience with streamlined workflows. Sonar analyzes all code, regardless of who writes it — your internal team, genAI, or third parties — resulting in more secure, reliable, and maintainable applications. Rooted in the open source community, Sonar’s solutions support over 30 programming languages, frameworks, and infrastructure technologies.
+Today, Sonar is used by +7M developers and 400K organizations worldwide, including the DoD, Microsoft, NASA, Master Card, Siemens, and T‑Mobile.
+We believe in developing great products that are supported by great internal teams and a strong culture. We are highly committed to and obsessed with the company, users, each other, and our open source community. We have high standards and hold each other accountable for acting with positivity, dedication, thoughtfulness, empathy, and passion daily.
+We are deliberate with our decisions with high clarity of intention. At the same time, we feel extreme urgency and move forward quickly.
+And lastly, we are highly effective and operationally efficient
+. We operate collectively as One Team to accomplish our goals.
+At Sonar, CODE is more than just an acronym – it's a mindset that defines daily operations.
+At Sonar, we’re a group of brilliant, motivated, and driven professionals working hard to help supercharge developers to build better, faster. Sonar helps to continuously improve code quality and code security while reducing developer toil. This means that developers can focus on doing more of what they love and less of what they don’t. Our solutions don’t just solve symptoms of problems – we help fix issues at the source – for all code, whether it's developer‑written, AI‑generated, or from third parties.",2026-02-28,https://www.learn4good.com/jobs/geneva/illinois/software_development/4904015583/e/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+"ML Engineer, Voice & AI",Freed,Anywhere,"Python, Machine Learning",2-4 years,"Doctors are overworked, burnt out, and are quitting in masses.
+At Freed, we combine clinician love with the latest AI tech and intense execution to create products that make clinicians happier.
+Our first product is an AI scribe that automates medical documentation.
+• Acquired 26,000 paying and loving clinicians
+• Generated 100,000 patient notes daily and over 3 million monthly
+• Made thousands of clinicians happier
+With the backing of Sequoia Capital and other world-class VC’s, we are rapidly expanding our product offering. Patient-facing assistants, patient insights, EHR integrations, and other products are being built and used by thousands of clinicians every day.
+We are looking for entrepreneurs. Fast, ambitious, and smart individuals who want to take care of the people who care for our health. Expect intense, clinician-focused, and interesting co-workers who want to win.",2026-03-06,https://jobs.ashbyhq.com/freed/fb0e4b5f-8b27-4374-bf32-80506949db0b?utm_source_platform=workoutsideoffice.com&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI Engineer Trainee,FocusKPI Inc.,Anywhere,"Python, AWS, Data Science",2-4 years,"Location: Remote in United States (EST Preferred)
+Type: Full-Time / Unpaid Trainee Program
+We only consider your application if you submit your resume and a brief cover letter outlining your experience with relevant projects, coursework/work experience, and why you’re interested in this role to danz@focuskpi.com.
+Build the Future of AI with Agents & Applied Engineering.
+Are you eager to work at the intersection of AI innovation and real-world product development? Our 3-month AI Trainee Program is your gateway to mastering advanced AI techniques—like multi-agent systems, ChatGPT-style prompting, Retrieval-Augmented Generation (RAG)—while sharpening your software engineering skills through hands-on experience and mentorship.
+This is more than just a training program—it's a fast track into the next generation of AI development.
++ LLM orchestration and agent frameworks (LangGraph, CrewAI, AutoGen)
++ Custom GPT-based agents that support use cases like sales intelligence, document processing, and customer insight generation",2026-03-06,https://www.monster.com/job-openings/ai-engineer-trainee-boston-ma--c5b78786-3818-4bab-81c5-b96eb4dd3904?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Data & AI Platform Engineer,Armaninollp,"Nashville, TN","Python, SQL, AWS, Data Engineering",2-4 years,"At Armanino, you determine your career path. This means it's possible to pursue challenges you are passionate about, in industries you care about.
+Armanino is proud to beAmong the top 20 Largest Accounting and Consulting Firms in the Nationand one of theBest Places to Work. We have a community of resources that are ready and willing to support your ideas, build your skills and expand your professional network. We want you to integrate all aspects of your life with your career. At Armanino, we know you don't check-out of life when you check-in at work. That's why we've created a unique work environment where your passions, work, and family & friends can overlap. We want to help you achieve growth by giving you access to a network of smart and supportive people, willing to listen to your ideas.
+We deliver reporting, analytics, warehousing, and targeted ML/AI/GenAI solutions across Microsoft Cloud (Azure, M365, Dynamics, Power Platform) and hybrid/on-prem environments. We partner with application teams and systems engineering to run secure, reliable, and well-governed platforms.
+This is an early-career engineering role focused on building, operating, and improving cloud data/analytics platforms (e.g., Microsoft Fabric, Snowflake, Databricks) and supporting BI delivery (e.g., Power BI, Tableau). You'll contribute to platform reliability, CI/CD, environment setup, and operational runbooks-while learning best practices in security, governance, and deployment automation from senior engineers.
+Platform Operations & Enablement (Foundational)
+• Support day-to-day operations for cloud data platforms (workspace/project setup, access requests, basic configuration, troubleshooting).
+• Assist with platform hygiene: organizing environments, documenting standards, and improving repeatability.
+• Help implement and maintain guardrails (naming/tagging conventions, access patterns, basic cost awareness).",2026-02-27,"https://www.ziprecruiter.com/c/Armaninollp/Job/Data-&-AI-Platform-Engineer/-in-Nashville,TN?jid=40018ad63d09a673&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+Senior Software Development Engineer-Full Stack-AI,CVS Health,"Raleigh, NC","NLP, AWS",8+ years,"We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time.
+We are seeking a highly skilled Senior Software Development Engineer with deep expertise in Angular to help shape and scale our next‑generation platform products. This role will focus heavily on building and optimizing real-time chat experiences and supporting a broad range of chat use cases across the enterprise.
+The Senior Software Development Engineer will architect and develop reusable UI frameworks, enhance platform-wide capabilities, and collaborate closely with Product, Backend, Architecture, and UX teams to deliver seamless, performant, and reliable chat solutions used across multiple business lines.
+Work Breakdown Structure for This Role
+Hands-On Engineering – 75%
+• Develop and enhance real-time UI components for platform products and reusable Angular frameworks.
+• Contribute to DevOps activities, including CI/CD pipelines, deployment automation, and environment support.
+• Support cloud integrations, configuration, and troubleshooting within Google Cloud Platform (GCP) for UI and platform product services.",2026-02-26,"https://www.glassdoor.com/job-listing/senior-software-development-engineer-full-stack-ai-cvs-health-JV_IC1138960_KO0,50_KE51,61.htm?jl=1010045720255&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+Senior Python AI Engineer,DeweyLearn,Anywhere,"Python, SQL, NLP, Data Science",7+ years,"We are DeweyLearn, Inc., an EdTech startup on a mission to revolutionize the education landscape. We’re building something extraordinary and are seeking exceptional engineers to join us on this journey. This is a unique opportunity to shape the future of education technology from the ground up.
+• Develop scalable Python services and production-grade APIs
+• Design, implement, and improve AI features using LLMs and modern ML techniques
+• Architect and optimize retrieval systems (RAG, embeddings, vector databases, search pipelines)
+• Take AI systems from concept and prototype to reliable, observable, production deployments
+• Collaborate closely with product, founders, and stakeholders to shape product direction
+• Continuously improve system architecture, data pipelines, and ML/AI infrastructure
+• You’re a curious technologist at heart. You like understanding how things work, and you enjoy exploring new tools, approaches, and ideas",2026-02-17,https://www.indeed.com/viewjob?jk=d3e1f71c8b86c6b4&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+Principal AI Engineer,VirtualVocations,"Bakersfield, CA",Machine Learning,8+ years,"A company is looking for a Principal AI Engineer, Chatbot Development.
+Lead the design, development, and lifecycle management for conversational Chatbots products
+Drive experimentation, simulations, and continuous learning pipelines for Chatbot performance optimization
+Ensure system scalability, security, and regulatory compliance of AI-powered solutions in the crypto exchange domain
+Required Qualifications
+PhD or Master's in Computer Science, AI, Machine Learning, or related field with at least 10 years of industry experience
+Deep understanding of the engineering complexity behind industrial dialogue systems
+Proven experience deploying large-scale conversational products in production environments",2026-03-02,https://www.talent.com/view?id=554654293731312337&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+AI/ML Software Engineer,Frontier Technology Inc.,"Atlanta, GA","Python, SQL, AWS",8+ years,"Frontier Technology Inc. (FTI) is seeking an AI/ML Software Engineer to design, build, and deploy secure, scalable software and data systems that support mission operations, analytics, and simulation environments. This role is for a hands-on engineer and someone who loves writing code, building systems end-to-end, and solving real-world technical challenges in secure, distributed environments.
+FTI delivers mission-focused solutions to the Department of Defense (DoD/DoW) and Intelligence Community (IC) through advanced engineering, digital transformation, and program execution expertise. We help our customers solve complex challenges by integrating people, process, and technology.
+Software Design & Development
+• Design and implement APIs, data pipelines, and simulation runtime logic that connect and enable mission applications.
+• Develop software using modern programming languages such as Java, Python, C++, or TypeScript/Angular.
+• Write clean, testable, and maintainable code following secure coding and software engineering best practices.
+• Build and integrate modular microservices to improve scalability, maintainability, and interoperability.
+Cloud & Containerized Environments",2026-03-03,"https://www.ziprecruiter.com/c/Frontier-Technology-Inc./Job/AI-ML-Software-Engineer/-in-Atlanta,GA?jid=c8f635026b1f2071&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"

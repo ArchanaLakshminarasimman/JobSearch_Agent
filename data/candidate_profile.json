@@ -1,6 +1,27 @@
 {
-  "skills": ["python", "tensorflow", "pytorch", "sql", "aws"],
-  "preferred_locations": ["texas", "austin", "dallas", "houston"],
-  "years_experience": 4,
-  "min_skill_matches_k": 2
+  "name": "AI Engineer Candidate",
+  "skills": [
+    "AWS",
+    "Data Analysis",
+    "Data Engineering",
+    "Data Science",
+    "Keras",
+    "Machine Learning",
+    "NLP",
+    "Neural Networks",
+    "PyTorch",
+    "Python",
+    "SQL",
+    "Scikit-learn",
+    "Spark",
+    "Statistics",
+    "TensorFlow"
+  ],
+  "years_experience": 3,
+  "preferred_locations": [
+    "Remote",
+    "Texas",
+    "United States"
+  ],
+  "excluded_companies": []
 }

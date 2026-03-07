@@ -2,6 +2,21 @@ import pandas as pd
 from typing import Dict
 
 
+def _normalize_columns(data: pd.DataFrame) -> pd.DataFrame:
+    colmap = {
+        "Job Title": "title",
+        "Company": "company",
+        "Location": "location",
+        "Required Skills": "skills",
+        "Shortened Job Description": "description",
+        "URL": "job_url",
+        "Date Posted": "job_posted_date",
+        "Years of Experience Required": "years_experience_required",
+    }
+    rename_map = {c: colmap[c] for c in data.columns if c in colmap}
+    return data.rename(columns=rename_map)
+
+
 def _location_score(job_location: str, preferred_locations: list[str]) -> float:
     loc = (job_location or "").lower()
     if "remote" in loc:
@@ -14,13 +29,29 @@ def rank_jobs(filtered_df: pd.DataFrame, candidate_profile: Dict, top_k: int = 1
     Scores:
     - skill_overlap_ratio
     - location_score
-    - experience_score (commented for now until years column exists)
+    - experience_score
     """
-    df = filtered_df.copy()
+    df = _normalize_columns(filtered_df.copy())
+    if df.empty:
+        cols = [
+            "rank",
+            "title",
+            "company",
+            "location",
+            "skills",
+            "job_url",
+            "skill_overlap_count",
+            "skill_overlap_ratio",
+            "location_score",
+            "experience_score",
+            "final_score",
+            "rationale",
+        ]
+        return pd.DataFrame(columns=cols)
 
     candidate_skills = {s.lower() for s in candidate_profile.get("skills", [])}
     preferred_locations = candidate_profile.get("preferred_locations", [])
-    # candidate_years = int(candidate_profile.get("years_experience", 0))  # Uncomment later
+    candidate_years = float(candidate_profile.get("years_experience", 0))
 
     # Skill overlap
     if "skill_overlap_count" not in df.columns:
@@ -35,36 +66,39 @@ def rank_jobs(filtered_df: pd.DataFrame, candidate_profile: Dict, top_k: int = 1
         lambda x: _location_score(x, preferred_locations)
     )
 
-    # Experience score (COMMENTED FOR NOW)
-    # Expected new CSV column: years_experience_required
-    # df["years_experience_required"] = pd.to_numeric(df["years_experience_required"], errors="coerce")
-    # def _exp_score(req):
-    #     if pd.isna(req):
-    #         return 0.6
-    #     req = float(req)
-    #     if candidate_years >= req:
-    #         return 1.0
-    #     gap = req - candidate_years
-    #     if gap <= 1:
-    #         return 0.7
-    #     if gap <= 2:
-    #         return 0.4
-    #     return 0.1
-    # df["experience_score"] = df["years_experience_required"].apply(_exp_score)
+    # Experience score
+    df["years_experience_required"] = pd.to_numeric(
+        df.get("years_experience_required"), errors="coerce"
+    )
 
-    # Final score (without exp for now)
+    def _exp_score(req):
+        if pd.isna(req):
+            return 0.6
+        req = float(req)
+        if candidate_years >= req:
+            return 1.0
+        gap = req - candidate_years
+        if gap <= 1:
+            return 0.7
+        if gap <= 2:
+            return 0.4
+        return 0.1
+
+    df["experience_score"] = df["years_experience_required"].apply(_exp_score)
+
+    # Final score
     df["final_score"] = (
-        0.75 * df["skill_overlap_ratio"] +
-        0.25 * df["location_score"]
-        # + 0.20 * df["experience_score"]  # Uncomment later and adjust weights
+        0.50 * df["skill_overlap_ratio"] +
+        0.20 * df["location_score"] +
+        0.30 * df["experience_score"]
     )
 
     # Optional rationale per row
     df["rationale"] = df.apply(
         lambda r: (
             f"Skill overlap: {int(r['skill_overlap_count'])} ({r['skill_overlap_ratio']:.2f}), "
-            f"location score: {r['location_score']:.2f}"
-            # + f", experience score: {r['experience_score']:.2f}"  # Uncomment later
+            f"location score: {r['location_score']:.2f}, "
+            f"experience score: {r['experience_score']:.2f}"
         ),
         axis=1,
     )
@@ -75,7 +109,7 @@ def rank_jobs(filtered_df: pd.DataFrame, candidate_profile: Dict, top_k: int = 1
     cols = [
         "rank", "title", "company", "location", "skills", "job_url",
         "skill_overlap_count", "skill_overlap_ratio", "location_score",
-        # "experience_score",  # Uncomment later
+        "experience_score",
         "final_score", "rationale",
     ]
     return ranked[cols].reset_index(drop=True)

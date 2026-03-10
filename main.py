@@ -455,6 +455,17 @@ with open(artifacts_dir / "trace.json", "w", encoding="utf-8") as f:
 if agent_outputs["tailored_resume"] is not None:
     with open(artifacts_dir / "tailored_resume.json", "w", encoding="utf-8") as f:
         json.dump(agent_outputs["tailored_resume"], f, indent=2)
+    tailored = agent_outputs["tailored_resume"]
+    tailored_resume_text = (
+        f"Target Job: {tailored['selected_job_title']} - {tailored['company']}\n\n"
+        "Tailored Resume Summary\n"
+        f"{tailored['tailored_summary']}\n\n"
+        "Tailored Experience Bullets\n"
+        f"1. {tailored['tailored_bullets'][0]}\n"
+        f"2. {tailored['tailored_bullets'][1]}\n"
+    )
+    with open(artifacts_dir / "tailored_resume.txt", "w", encoding="utf-8") as f:
+        f.write(tailored_resume_text)
 
 
 if agent_outputs["filtered_df"] is not None:

@@ -6,11 +6,11 @@
     "Built machine learning models using Python and Scikit-learn to predict business outcomes.",
     "Developed deep learning pipelines using TensorFlow and PyTorch."
   ],
-  "tailored_summary": "AI/ML engineer with strong experience in Python, machine learning, and data analysis, skilled in building scalable AI solutions and deploying predictive models using TensorFlow and PyTorch on AWS.",
+  "tailored_summary": "AI/ML engineer with strong experience in Python, machine learning, and data analysis, skilled in building scalable AI solutions and deploying machine learning models on AWS",
   "tailored_bullets": [
-    "Developed and deployed machine learning models using Python, TensorFlow, and PyTorch to drive predictive analytics and improve business outcomes.",
-    "Built and optimized deep learning pipelines using TensorFlow and PyTorch, leveraging AWS for scalable and efficient model deployment."
+    "Developed and deployed machine learning models using Python, TensorFlow, and PyTorch to drive predictive analytics and improve business outcomes",
+    "Built and optimized deep learning pipelines using TensorFlow and PyTorch, with experience in scalable data engineering and cloud-based deployments on AWS"
   ],
-  "reasoning": "Tailored the summary and bullets to match the AI Engineer III job title, required skills, and shortened job description, focusing on Python, TensorFlow, PyTorch, machine learning, and AWS.",
+  "reasoning": "Tailored the summary and bullets to match the AI Engineer III job requirements, focusing on Python, machine learning, AWS, and data engineering skills",
   "job_rank": 1
 }

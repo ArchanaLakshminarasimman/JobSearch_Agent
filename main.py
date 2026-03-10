@@ -21,13 +21,19 @@ print("Gemini configured successfully.")
 
 JOBS_CSV = PROJECT_ROOT / "data" / "jobs_output.csv"
 CANDIDATE_JSON = PROJECT_ROOT / "data" / "candidate_profile.json"
+BASE_RESUME = PROJECT_ROOT / "data" / "base_resume.txt"
 
 sys.path.append(str(PROJECT_ROOT / "tools"))
 
 from filtering import filter_jobs
 from ranking import rank_jobs
+from tailoring_resume import (
+    ResumeTailoringTool,
+    extract_resume_parts,
+    select_best_bullets,
+)
 
-print("Imported filter_jobs and rank_jobs successfully.")
+print("Imported filter_jobs, rank_jobs, and resume tailoring helpers successfully.")
 
 
 df = pd.read_csv(JOBS_CSV)
@@ -78,6 +84,15 @@ def filtering_tool_wrapper(df: pd.DataFrame, candidate: dict) -> dict:
 def ranking_tool_wrapper(filtered_df: pd.DataFrame, candidate: dict, top_k: int = 10) -> dict:
     ranked_df = rank_jobs(filtered_df, candidate, top_k=top_k)
 
+    join_keys = [c for c in ["job_url", "title", "company", "location"] if c in ranked_df.columns]
+    metadata_cols = [c for c in join_keys + ["description"] if c in filtered_df.columns]
+    if "description" in metadata_cols and join_keys:
+        ranked_df = ranked_df.merge(
+            filtered_df[metadata_cols].drop_duplicates(subset=join_keys),
+            on=join_keys,
+            how="left",
+        )
+
     preview_cols = [
         c
         for c in [
@@ -106,6 +121,56 @@ def ranking_tool_wrapper(filtered_df: pd.DataFrame, candidate: dict, top_k: int 
         "best_job": best_job,
         "ranked_df": ranked_df,
     }
+
+
+def resume_tailoring_tool_wrapper(
+    ranked_df: pd.DataFrame,
+    filtered_df: pd.DataFrame,
+    candidate: dict,
+    job_rank: int = 1,
+) -> dict:
+    if ranked_df is None or ranked_df.empty:
+        raise ValueError("No ranked jobs available. Run ranking_tool first.")
+
+    if not BASE_RESUME.exists():
+        raise FileNotFoundError(f"Base resume not found: {BASE_RESUME}")
+
+    try:
+        selected_rank = max(1, int(job_rank))
+    except (TypeError, ValueError):
+        selected_rank = 1
+
+    selected_matches = ranked_df[ranked_df["rank"] == selected_rank]
+    if selected_matches.empty:
+        selected_matches = ranked_df.head(1)
+
+    selected_job = selected_matches.iloc[0].to_dict()
+
+    if not selected_job.get("description") and filtered_df is not None and not filtered_df.empty:
+        matched_rows = filtered_df
+        if selected_job.get("job_url") and "job_url" in filtered_df.columns:
+            matched_rows = filtered_df[filtered_df["job_url"] == selected_job["job_url"]]
+        elif all(k in filtered_df.columns for k in ["title", "company", "location"]):
+            matched_rows = filtered_df[
+                (filtered_df["title"] == selected_job.get("title", ""))
+                & (filtered_df["company"] == selected_job.get("company", ""))
+                & (filtered_df["location"] == selected_job.get("location", ""))
+            ]
+        if not matched_rows.empty and "description" in matched_rows.columns:
+            selected_job["description"] = matched_rows.iloc[0]["description"]
+
+    resume_summary, bullets = extract_resume_parts(str(BASE_RESUME))
+    selected_bullets = select_best_bullets(selected_job, bullets, top_k=2)
+
+    tailor = ResumeTailoringTool()
+    result = tailor.tailor_resume(
+        candidate_profile=candidate,
+        selected_job=selected_job,
+        resume_summary=resume_summary,
+        selected_bullets=selected_bullets,
+    )
+    result["job_rank"] = int(selected_job.get("rank", selected_rank))
+    return result
 
 
 filtering_fn = protos.FunctionDeclaration(
@@ -137,7 +202,24 @@ ranking_fn = protos.FunctionDeclaration(
     ),
 )
 
-gemini_tools = protos.Tool(function_declarations=[filtering_fn, ranking_fn])
+tailoring_fn = protos.FunctionDeclaration(
+    name="resume_tailoring_tool",
+    description=(
+        "Tailor the base resume for one ranked job by rewriting the summary and exactly two "
+        "experience bullet points. Use this after ranking."
+    ),
+    parameters=protos.Schema(
+        type=protos.Type.OBJECT,
+        properties={
+            "job_rank": protos.Schema(
+                type=protos.Type.INTEGER,
+                description="Rank number of the job to tailor the resume for",
+            )
+        },
+    ),
+)
+
+gemini_tools = protos.Tool(function_declarations=[filtering_fn, ranking_fn, tailoring_fn])
 
 
 model = genai.GenerativeModel(
@@ -149,16 +231,17 @@ You are a single LLM-based AI job search agent.
 Your task:
 1. Analyze the candidate profile and the available job dataset.
 2. Decide which tool to call and explain why.
-3. You must use the filtering_tool and ranking_tool before making a final recommendation.
+3. You must use filtering_tool, ranking_tool, and resume_tailoring_tool before making a final recommendation.
 4. After each tool call, briefly explain what you learned from the output.
 5. End by recommending exactly one best job and explain why it is the best fit.
+6. Include the tailored summary and the two tailored bullet points in the final answer.
 
 Rules:
 - Do not pretend a tool ran if it did not.
 - Use only the provided dataset and tool outputs.
 - Keep reasoning concise but clear.
 - When calling ranking_tool, request the full shortlist, not just one row.
-- Do not do resume tailoring yet.
+- Use resume_tailoring_tool on the final selected ranked job.
 """,
 )
 
@@ -170,8 +253,10 @@ def run_agent(df: pd.DataFrame, candidate: dict):
 
     filtered_df_cache = None
     ranked_df_cache = None
+    tailored_resume_cache = None
     used_filtering = False
     used_ranking = False
+    used_tailoring = False
     trace = []
 
     dataset_preview = df.head(8).fillna("").to_dict(orient="records")
@@ -190,9 +275,9 @@ Find the best matching job for this candidate.
 
 Remember:
 - Decide which tool to use and why.
-- Use filtering_tool and ranking_tool before giving a final answer.
+- Use filtering_tool, ranking_tool, and resume_tailoring_tool before giving a final answer.
 - Ask ranking_tool for the full ranked shortlist so all filtered jobs can be compared.
-- Do not do resume tailoring in this run.
+- Use resume_tailoring_tool on the best-ranked job after ranking.
 """
 
     response = chat.send_message(user_prompt)
@@ -227,10 +312,10 @@ Remember:
                     "tool_calls": [],
                 }
             )
-            if not (used_filtering and used_ranking):
+            if not (used_filtering and used_ranking and used_tailoring):
                 print("\nAgent stopped before using all required tools. Requesting continuation.")
                 response = chat.send_message(
-                    "You must use both filtering_tool and ranking_tool before finishing. "
+                    "You must use filtering_tool, ranking_tool, and resume_tailoring_tool before finishing. "
                     "Continue by calling the missing required tool(s)."
                 )
                 continue
@@ -296,6 +381,40 @@ Remember:
                             f"(score={best['final_score']:.2f})"
                         )
 
+            elif tool_name == "resume_tailoring_tool":
+                if ranked_df_cache is None:
+                    payload = {
+                        "error": "resume_tailoring_tool called before ranking_tool. Rank jobs first."
+                    }
+                else:
+                    requested_job_rank = tool_args.get("job_rank", 1)
+                    try:
+                        job_rank = max(1, int(requested_job_rank))
+                    except (TypeError, ValueError):
+                        job_rank = 1
+
+                    result = resume_tailoring_tool_wrapper(
+                        ranked_df=ranked_df_cache,
+                        filtered_df=filtered_df_cache,
+                        candidate=candidate,
+                        job_rank=job_rank,
+                    )
+                    tailored_resume_cache = result
+                    used_tailoring = True
+
+                    payload = {
+                        "job_rank": result["job_rank"],
+                        "selected_job_title": result["selected_job_title"],
+                        "company": result["company"],
+                        "tailored_summary": result["tailored_summary"],
+                        "tailored_bullets": result["tailored_bullets"],
+                        "reasoning": result["reasoning"],
+                    }
+                    print(
+                        f"Tailoring result: rank {payload['job_rank']} | "
+                        f"{payload['selected_job_title']} at {payload['company']}"
+                    )
+
             else:
                 payload = {"error": f"Unknown tool: {tool_name}"}
 
@@ -321,6 +440,7 @@ Remember:
     return {
         "filtered_df": filtered_df_cache,
         "ranked_df": ranked_df_cache,
+        "tailored_resume": tailored_resume_cache,
         "trace": trace,
     }
 
@@ -331,6 +451,10 @@ artifacts_dir = PROJECT_ROOT / "artifacts"
 artifacts_dir.mkdir(exist_ok=True)
 with open(artifacts_dir / "trace.json", "w", encoding="utf-8") as f:
     json.dump(agent_outputs["trace"], f, indent=2)
+
+if agent_outputs["tailored_resume"] is not None:
+    with open(artifacts_dir / "tailored_resume.json", "w", encoding="utf-8") as f:
+        json.dump(agent_outputs["tailored_resume"], f, indent=2)
 
 
 if agent_outputs["filtered_df"] is not None:
@@ -350,3 +474,14 @@ else:
 print("\nTop Ranked Jobs:")
 for _, row in agent_outputs["ranked_df"].iterrows():
     print(f"{row['rank']}. {row['title']} - {row['company']} ({row['location']})")
+
+
+if agent_outputs["tailored_resume"] is not None:
+    tailored = agent_outputs["tailored_resume"]
+    print("\nTailored Resume Summary:")
+    print(tailored["tailored_summary"])
+    print("\nTailored Experience Bullets:")
+    for idx, bullet in enumerate(tailored["tailored_bullets"], start=1):
+        print(f"{idx}. {bullet}")
+else:
+    print("\nNo tailored resume output available.")

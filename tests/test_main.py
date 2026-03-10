@@ -65,6 +65,14 @@ def _install_fake_gemini(monkeypatch):
                         FakePart(function_call=FakeFunctionCall("ranking_tool", {"top_k": 10})),
                     ]
                 )
+            if self.turn == 2:
+                self.turn += 1
+                return FakeResponse(
+                    [
+                        FakePart(text="I will tailor the resume for the top-ranked job."),
+                        FakePart(function_call=FakeFunctionCall("resume_tailoring_tool", {"job_rank": 1})),
+                    ]
+                )
 
             return FakeResponse(
                 [
@@ -102,6 +110,40 @@ def _install_fake_gemini(monkeypatch):
     monkeypatch.setitem(sys.modules, "google.generativeai", generativeai_module)
 
 
+def _install_fake_groq(monkeypatch):
+    groq_module = ModuleType("groq")
+
+    class FakeGroqResponse:
+        def __init__(self):
+            content = json.dumps(
+                {
+                    "tailored_summary": "AI/ML engineer with strong Python, TensorFlow, SQL, and AWS experience aligned to AI engineering roles.",
+                    "tailored_bullets": [
+                        "Built machine learning models using Python, TensorFlow, and SQL to support production-ready AI applications.",
+                        "Developed deep learning pipelines and collaborated with teams to deploy AI-powered analytics solutions.",
+                    ],
+                    "reasoning": "Matched the summary and bullets to the selected role using only resume and candidate details.",
+                }
+            )
+            self.choices = [SimpleNamespace(message=SimpleNamespace(content=content))]
+
+    class FakeGroqCompletions:
+        def create(self, **kwargs):
+            return FakeGroqResponse()
+
+    class FakeGroqChat:
+        def __init__(self):
+            self.completions = FakeGroqCompletions()
+
+    class FakeGroq:
+        def __init__(self, api_key):
+            self.api_key = api_key
+            self.chat = FakeGroqChat()
+
+    groq_module.Groq = FakeGroq
+    monkeypatch.setitem(sys.modules, "groq", groq_module)
+
+
 def _stage_temp_project(tmp_path: Path) -> Path:
     repo_root = Path(__file__).resolve().parents[1]
     project_root = tmp_path / "JobSearch_Agent"
@@ -111,6 +153,11 @@ def _stage_temp_project(tmp_path: Path) -> Path:
     shutil.copy(repo_root / "main.py", project_root / "main.py")
     shutil.copy(repo_root / "tools" / "filtering.py", project_root / "tools" / "filtering.py")
     shutil.copy(repo_root / "tools" / "ranking.py", project_root / "tools" / "ranking.py")
+    shutil.copy(
+        repo_root / "tools" / "tailoring_resume.py",
+        project_root / "tools" / "tailoring_resume.py",
+    )
+    shutil.copy(repo_root / "data" / "base_resume.txt", project_root / "data" / "base_resume.txt")
 
     jobs_df = pd.DataFrame(
         [
@@ -161,20 +208,27 @@ def _stage_temp_project(tmp_path: Path) -> Path:
 
 def test_main_runs_agent_loop_and_writes_trace(tmp_path, monkeypatch):
     _install_fake_gemini(monkeypatch)
+    _install_fake_groq(monkeypatch)
     project_root = _stage_temp_project(tmp_path)
     monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    monkeypatch.setenv("GROQ_API_KEY", "test-key")
 
     globals_after_run = runpy.run_path(str(project_root / "main.py"), run_name="__main__")
 
     artifacts_trace = project_root / "artifacts" / "trace.json"
+    tailored_resume = project_root / "artifacts" / "tailored_resume.json"
     assert artifacts_trace.exists()
+    assert tailored_resume.exists()
 
     trace = json.loads(artifacts_trace.read_text(encoding="utf-8"))
-    assert len(trace) == 3
+    assert len(trace) == 4
     assert trace[0]["tool_calls"][0]["tool_name"] == "filtering_tool"
     assert trace[1]["tool_calls"][0]["tool_name"] == "ranking_tool"
+    assert trace[2]["tool_calls"][0]["tool_name"] == "resume_tailoring_tool"
 
     agent_outputs = globals_after_run["agent_outputs"]
     assert agent_outputs["filtered_df"] is not None
     assert agent_outputs["ranked_df"] is not None
+    assert agent_outputs["tailored_resume"] is not None
+    assert len(agent_outputs["tailored_resume"]["tailored_bullets"]) == 2
     assert len(agent_outputs["ranked_df"]) >= 1

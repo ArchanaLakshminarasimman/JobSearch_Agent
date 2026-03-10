@@ -39,6 +39,7 @@ def rank_jobs(filtered_df: pd.DataFrame, candidate_profile: Dict, top_k: int = 1
             "company",
             "location",
             "skills",
+            "description",
             "job_url",
             "skill_overlap_count",
             "skill_overlap_ratio",
@@ -107,7 +108,7 @@ def rank_jobs(filtered_df: pd.DataFrame, candidate_profile: Dict, top_k: int = 1
     ranked["rank"] = range(1, len(ranked) + 1)
 
     cols = [
-        "rank", "title", "company", "location", "skills", "job_url",
+        "rank", "title", "company", "location", "skills", "description", "job_url",
         "skill_overlap_count", "skill_overlap_ratio", "location_score",
         "experience_score",
         "final_score", "rationale",

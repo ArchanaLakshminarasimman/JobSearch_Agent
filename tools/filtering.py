@@ -9,6 +9,7 @@ def _parse_skills(value) -> list[str]:
         return []
     text = str(value).strip()
     try:
+        # Most rows store skills as a Python-style list string.
         parsed = ast.literal_eval(text)
         if isinstance(parsed, list):
             return [str(x).strip().lower() for x in parsed if str(x).strip()]
@@ -45,6 +46,7 @@ def _normalize_columns(data: pd.DataFrame) -> pd.DataFrame:
     """
     Supports both old and new CSV schemas by normalizing to internal names.
     """
+    # This lets the tool work with either the assignment column names or our internal ones.
     colmap = {
         "Job Title": "title",
         "Company": "company",

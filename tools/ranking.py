@@ -3,6 +3,7 @@ from typing import Dict
 
 
 def _normalize_columns(data: pd.DataFrame) -> pd.DataFrame:
+    # Normalize the assignment CSV headers to the names used by the ranking logic.
     colmap = {
         "Job Title": "title",
         "Company": "company",
@@ -85,6 +86,7 @@ def rank_jobs(filtered_df: pd.DataFrame, candidate_profile: Dict, top_k: int = 1
             return 0.4
         return 0.1
 
+    # Higher scores mean the candidate is closer to the target experience level.
     df["experience_score"] = df["years_experience_required"].apply(_exp_score)
 
     # Final score
@@ -107,6 +109,7 @@ def rank_jobs(filtered_df: pd.DataFrame, candidate_profile: Dict, top_k: int = 1
     ranked = df.sort_values("final_score", ascending=False).head(top_k).copy()
     ranked["rank"] = range(1, len(ranked) + 1)
 
+    # Keep description in the ranked output so downstream tailoring has the job context.
     cols = [
         "rank", "title", "company", "location", "skills", "description", "job_url",
         "skill_overlap_count", "skill_overlap_ratio", "location_score",

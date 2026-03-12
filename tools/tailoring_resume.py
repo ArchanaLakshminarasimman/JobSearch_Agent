@@ -26,7 +26,7 @@ def extract_resume_parts(resume_file_path: str) -> Tuple[str, List[str]]:
 
     lines = [line.strip() for line in text.splitlines() if line.strip()]
 
-    # Extract summary
+    # Pull out the summary block before the Experience section.
     summary_lines = []
     in_summary = False
     for line in lines:
@@ -40,7 +40,7 @@ def extract_resume_parts(resume_file_path: str) -> Tuple[str, List[str]]:
 
     resume_summary = " ".join(summary_lines).strip()
 
-    # Extract bullets under Experience until Skills
+    # Grab the bullet points from the Experience section only.
     bullets = []
     in_experience = False
     for line in lines:
@@ -72,6 +72,7 @@ def select_best_bullets(selected_job: Dict[str, Any], bullets: List[str], top_k:
     ])
     job_tokens = tokenize(job_text)
 
+    # Start from bullets that already overlap with the job instead of rewriting random ones.
     scored = []
     for bullet in bullets:
         bullet_tokens = tokenize(bullet)
@@ -160,6 +161,7 @@ Selected Experience Bullet 2:
 
     def _extract_json(self, raw_text: str) -> Dict[str, Any]:
         cleaned = raw_text.strip()
+        # The model sometimes wraps JSON in code fences, so strip them first.
         cleaned = cleaned.replace("```json", "").replace("```", "").strip()
 
         start = cleaned.find("{")
@@ -206,6 +208,7 @@ Selected Experience Bullet 2:
         if not isinstance(parsed["tailored_bullets"], list) or len(parsed["tailored_bullets"]) != 2:
             raise ValueError("Model must return exactly 2 tailored bullets.")
 
+        # Return a compact payload that the main agent loop can log and save directly.
         return {
             "tool_name": "Resume Tailoring Tool",
             "selected_job_title": selected_job.get("title", ""),

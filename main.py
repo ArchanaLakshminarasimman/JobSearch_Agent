@@ -84,6 +84,7 @@ def filtering_tool_wrapper(df: pd.DataFrame, candidate: dict) -> dict:
 def ranking_tool_wrapper(filtered_df: pd.DataFrame, candidate: dict, top_k: int = 10) -> dict:
     ranked_df = rank_jobs(filtered_df, candidate, top_k=top_k)
 
+    # Keep the original job description attached so the tailoring step has full context.
     join_keys = [c for c in ["job_url", "title", "company", "location"] if c in ranked_df.columns]
     metadata_cols = [c for c in join_keys + ["description"] if c in filtered_df.columns]
     if "description" in metadata_cols and join_keys:
@@ -140,6 +141,7 @@ def resume_tailoring_tool_wrapper(
     except (TypeError, ValueError):
         selected_rank = 1
 
+    # If the requested rank is missing, just use the top-ranked job.
     selected_matches = ranked_df[ranked_df["rank"] == selected_rank]
     if selected_matches.empty:
         selected_matches = ranked_df.head(1)
@@ -312,6 +314,7 @@ Remember:
                     "tool_calls": [],
                 }
             )
+            # Keep the chat going until all required tools have been used at least once.
             if not (used_filtering and used_ranking and used_tailoring):
                 print("\nAgent stopped before using all required tools. Requesting continuation.")
                 response = chat.send_message(
@@ -449,6 +452,7 @@ agent_outputs = run_agent(df, candidate)
 
 artifacts_dir = PROJECT_ROOT / "artifacts"
 artifacts_dir.mkdir(exist_ok=True)
+# Save the full trace so it is easy to inspect the agent's decisions after the run.
 with open(artifacts_dir / "trace.json", "w", encoding="utf-8") as f:
     json.dump(agent_outputs["trace"], f, indent=2)
 

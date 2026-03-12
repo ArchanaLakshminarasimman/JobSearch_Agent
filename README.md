@@ -27,8 +27,6 @@ JobSearch_Agent/
 │   ├── filtering.py
 │   ├── ranking.py
 │   └── tailoring_resume.py
-├── scripts/
-│   └── run_tools.py
 ├── tests/
 │   ├── test_filtering.py
 │   ├── test_ranking.py
@@ -109,7 +107,7 @@ After a successful run, the following files are written to `artifacts/`:
 - `tailored_resume.txt`
   - plain-text tailored resume output
 
-Additional CSV artifacts may also be created depending on the helper scripts used.
+Additional CSV artifacts are also written for filtered and ranked job outputs.
 
 ## Input Files
 
@@ -144,16 +142,6 @@ pytest tests/test_main.py -q
 ```
 
 If `pytest` has issues in a local Anaconda/Python environment, the main script can still be validated by running:
-
-```bash
-python main.py
-```
-
-## Helper Script
-
-`scripts/run_tools.py` is a helper script for directly running filtering and ranking. It is not the main assignment entrypoint.
-
-For grading or demo purposes, use:
 
 ```bash
 python main.py

@@ -27,6 +27,8 @@ JobSearch_Agent/
 │   ├── filtering.py
 │   ├── ranking.py
 │   └── tailoring_resume.py
+├── scripts/
+│   └── scrape_jobs.py
 ├── tests/
 │   ├── test_filtering.py
 │   ├── test_ranking.py
@@ -39,6 +41,7 @@ JobSearch_Agent/
 - Python 3.10+
 - A Gemini API key for the main agent
 - A Groq API key for the resume tailoring tool
+- A SerpAPI key only if you want to regenerate the job dataset
 
 ## Installation
 
@@ -68,6 +71,12 @@ import os
 print("GEMINI_API_KEY set:", bool(os.getenv("GEMINI_API_KEY")))
 print("GROQ_API_KEY set:", bool(os.getenv("GROQ_API_KEY")))
 PY
+```
+
+If you want to regenerate the dataset from the scraping script, also set:
+
+```bash
+export SERPAPI_KEY='your_serpapi_key'
 ```
 
 ## How to Run
@@ -114,11 +123,13 @@ Additional CSV artifacts are also written for filtered and ranked job outputs.
 The main inputs are:
 
 - `data/jobs_output.csv`
-  - manually collected AI/ML job postings
+  - AI/ML job postings used by the agent
 - `data/candidate_profile.json`
   - candidate skills, years of experience, and preferred locations
 - `data/base_resume.txt`
   - base resume used for resume tailoring
+
+These files can also be regenerated using `scripts/scrape_jobs.py`.
 
 ## Main Files
 
@@ -130,6 +141,8 @@ The main inputs are:
   - scores and ranks filtered jobs
 - `tools/tailoring_resume.py`
   - rewrites the resume summary and two experience bullet points
+- `scripts/scrape_jobs.py`
+  - generates `data/jobs_output.csv`, `data/candidate_profile.json`, and `data/base_resume.txt`
 
 ## Tests
 
@@ -147,11 +160,27 @@ If `pytest` has issues in a local Anaconda/Python environment, the main script c
 python main.py
 ```
 
+## Optional Dataset Regeneration
+
+To regenerate the dataset and supporting input files, run:
+
+```bash
+python scripts/scrape_jobs.py
+```
+
+This script writes:
+- `data/jobs_output.csv`
+- `data/candidate_profile.json`
+- `data/base_resume.txt`
+
+This step is optional for grading. The main agent can be run directly with the files already included in `data/`.
+
 ## Notes
 
 - The project currently uses `google.generativeai` for Gemini integration.
 - You may see a deprecation warning from Google about that SDK. The script still runs, but the package has been deprecated upstream.
 - Resume tailoring depends on the Groq API being available and the `GROQ_API_KEY` being set.
+- Dataset scraping depends on SerpAPI being available and the `SERPAPI_KEY` being set.
 
 ## Demo Summary
 
